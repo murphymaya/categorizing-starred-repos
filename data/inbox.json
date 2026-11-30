@@ -408,6 +408,80 @@
       ],
       "stars": 781,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"logo.png\" alt=\"WinNative\" width=\"500\">\n</p>\n<p align=\"center\">\n    <a href=\"https://discord.gg/uhTkvGfakU\">\n        <img src=\"https://img.shields.io/discord/1358831699814912141?color=5865F2&label=WinNative&logo=discord&logoColor=white\"\n            alt=\"Discord\">\n    </a>\n</p>\n\n## WinNative: A Community Built Windows Emulation App for Android\n\n**WinNative** is an advanced, high-performance Windows (x86_64) emulation environment for Android,\nunifying the best of **Winlator Bionic** and **Pluvia**. It delivers the full Winlator experience,\nmakes it easy to connect your Steam, Epic and GOG libraries, and runs classic console games\nalongside them.\n\n| | |\n| --- | --- |\n| 📦 **Install** | [Releases](https://github.com/WinNative-Emu/WinNative/releases) |\n| 🎮 **Retro consoles** | [docs/RETRO-CONSOLES.md](docs/RETRO-CONSOLES.md) — NES through PlayStation 2 |\n| 🎞️ **Frame generation** | [docs/FRAME-GENERATION.md](docs/FRAME-GENERATION.md) — LSFG and WFG (WinNative/Wi"
+    },
+    {
+      "id": 1209677886,
+      "repo": "builtbybel/FluentCleaner",
+      "url": "https://github.com/builtbybel/FluentCleaner",
+      "description": "FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.",
+      "language": "C#",
+      "topics": [
+        "cleaner",
+        "windows-10",
+        "windows-11",
+        "winui3"
+      ],
+      "stars": 7812,
+      "readme_snippet": "[<a href=\"README.md\">English</a>]| [<a href=\"README_ID.md\">Indonesia</a>]| [<a href=\"README_PL.md\">Polski</a>]\n\n> [!CAUTION]\n> ## ⚠️ Beware of Fake FluentCleaner Websites\n>\n> **FluentCleaner has no affiliation with `fluentcleaner.org`**\n>\n> The **only official source** for FluentCleaner is **this GitHub repository**. I do not own, operate, or endorse that website or any other third-party download site.\n>\n> **For your safety, only download FluentCleaner from the official releases published here on GitHub.**\n>\n> A polished website doesn't make it official, **always verify the source. 🛡️**\n---\n\n# FluentCleaner\n### modern, transparent, no spyware, no scareware, no dark patterns, no upsell garbage, no fake registry magic\n\n\n<img width=\"1536\" height=\"1024\" alt=\"FluentCleaner\" src=\"FluentCleaner/Assets/Banner.png\" />\n\n\n_i built my own take on a cleaner, inspired by the old CCleaner from back in the 2006 days, just adapted to how things should work today. modern (built with WinUI 3), minimal an"
+    },
+    {
+      "id": 1362586214,
+      "repo": "Erkalin/Jetro",
+      "url": "https://github.com/Erkalin/Jetro",
+      "description": "Everything you'll ever need from a modern download manager. Not only a segmented-engine file downloader, but also a social media video/audio downloader supporting 1000+ social platforms.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "downloader",
+        "downloader-for-youtube",
+        "downloadmanager",
+        "electron",
+        "english",
+        "modern",
+        "persian",
+        "portable",
+        "react-native",
+        "typescript"
+      ],
+      "stars": 11,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"src/assets/Jetro.png\" alt=\"Jetro\" width=\"200\" />\n\n<p><strong>A modern and professional download manager for Windows with a segmented multi-connection\nengine, bundled with yt-dlp for video and audio downloads from <big>1000+</big> platforms.</strong></p>\n\n<p><a href=\"README-fa.md\">برای خواندن مستندات فارسی کلیک کنید</a></p>\n\n<p>\n<a href=\"package.json\"><img src=\"https://img.shields.io/badge/version-1.3.0-blue?style=for-the-badge\" alt=\"Version\" /></a>\n  <a href=\"https://github.com/Erkalin/Jetro/releases\"><img src=\"https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white\" alt=\"Platform\" /></a>\n  <a href=\"https://www.electronjs.org/\"><img src=\"https://img.shields.io/badge/Electron-33-47848F?style=for-the-badge&logo=electron&logoColor=white\" alt=\"Electron\" /></a>\n  <a href=\"https://react.dev/\"><img src=\"https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black\" alt=\"React\" /></a>\n  "
+    },
+    {
+      "id": 1470685234,
+      "repo": "076one/076one-vpn",
+      "url": "https://github.com/076one/076one-vpn",
+      "description": "",
+      "language": "Go",
+      "topics": [],
+      "stars": 12,
+      "readme_snippet": "# 076one VPN (Android)\n\n**Download v1.8.8** (versionCode 22, Android 5.0+):\n- [arm64-v8a (most phones)](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.8-arm64-v8a.apk)\n- [armeabi-v7a (older 32-bit phones)](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.8-armeabi-v7a.apk)\n- [universal (both)](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.8.apk)\n\nSHA-256 files are next to each APK in `release/`; `release/latest.json` feeds the in-app updater. Signing certificate SHA-256: `ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8`.\n\nLicences of bundled components: psiphon-tunnel-core and libfpn GPL-3.0, Aether AGPL-3.0, Xray-core MPL-2.0, warp-plus MIT, Cinzel OFL — see `android/assets/licenses/`.\nBuild: `KS_PASS=... ./build.sh` with your own keystore at `android/o76one-release.jks` (not included).\n\n---\n\n# 076one — Android VPN: MASQUE (CONNECT-IP, RFC 9484) over HTTP/3 (QUIC) with automatic HTTP/2 fallback, to free Cloudflar"
+    },
+    {
+      "id": 699432836,
+      "repo": "jianchang512/pyvideotrans",
+      "url": "https://github.com/jianchang512/pyvideotrans",
+      "description": "Translate the video from one language to another and embed dubbing & subtitles.",
+      "language": "Python",
+      "topics": [
+        "speech-to-text",
+        "stt",
+        "subtitle-translation",
+        "text-to-speech",
+        "tts",
+        "video-transition"
+      ],
+      "stars": 19897,
+      "readme_snippet": "﻿# pyVideoTrans\n\n> | Sponsors ||\n> | :--- | :--- |\n> | [Recall.ai Meeting Transcription API](https://www.recall.ai/product/meeting-transcription-api?utm_source=github&utm_medium=sponsorship&utm_campaign=jianchang512-pyvideotrans)   | If you’re looking for a transcription API for meetings, consider checking out **[Recall.ai](https://www.recall.ai/product/meeting-transcription-api?utm_source=github&utm_medium=sponsorship&utm_campaign=jianchang512-pyvideotrans)** , an API that works with Zoom, Google Meet, Microsoft Teams, and more |\n> | <a  href=\"https://apixo.ai/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=pyvideotrans&amp;utm_content=logo\"><img width=\"200\"  alt=\"apixo-card-mcp-en\" src=\"https://github.com/user-attachments/assets/d497d7b9-462c-4553-9775-5d5bf7365476\" /></a> | **[APIXO AI](https://apixo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=pyvideotrans&utm_content=brand_mention): All-in-One AI Video Maker & Multimodal Creation Platform**<br>Create vi"
+    },
+    {
+      "id": 814156295,
+      "repo": "BunsDev/perplexica-search-engine-ai",
+      "url": "https://github.com/BunsDev/perplexica-search-engine-ai",
+      "description": "Perplexica is an AI-powered search engine. It is an Open source alternative to Perplexity AI",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 571,
+      "readme_snippet": "# Vane 🔍\n\n[![GitHub Repo stars](https://img.shields.io/github/stars/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/stargazers)\n[![GitHub forks](https://img.shields.io/github/forks/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/network/members)\n[![GitHub watchers](https://img.shields.io/github/watchers/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/watchers)\n[![Docker Pulls](https://img.shields.io/docker/pulls/itzcrazykns1337/vane?color=blue)](https://hub.docker.com/r/itzcrazykns1337/vane)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/ItzCrazyKns/Vane/blob/master/LICENSE)\n[![GitHub last commit](https://img.shields.io/github/last-commit/ItzCrazyKns/Vane?color=green)](https://github.com/ItzCrazyKns/Vane/commits/master)\n[![Discord](https://dcbadge.limes.pink/api/server/26aArMy8tT?style=flat)](https://discord.gg/26aArMy8tT)\n\nVane is a **privacy-focused AI answering engine** that runs e"
     }
   ]
 }
