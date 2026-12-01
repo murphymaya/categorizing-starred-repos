@@ -482,6 +482,116 @@
       "topics": [],
       "stars": 571,
       "readme_snippet": "# Vane 🔍\n\n[![GitHub Repo stars](https://img.shields.io/github/stars/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/stargazers)\n[![GitHub forks](https://img.shields.io/github/forks/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/network/members)\n[![GitHub watchers](https://img.shields.io/github/watchers/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/watchers)\n[![Docker Pulls](https://img.shields.io/docker/pulls/itzcrazykns1337/vane?color=blue)](https://hub.docker.com/r/itzcrazykns1337/vane)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/ItzCrazyKns/Vane/blob/master/LICENSE)\n[![GitHub last commit](https://img.shields.io/github/last-commit/ItzCrazyKns/Vane?color=green)](https://github.com/ItzCrazyKns/Vane/commits/master)\n[![Discord](https://dcbadge.limes.pink/api/server/26aArMy8tT?style=flat)](https://discord.gg/26aArMy8tT)\n\nVane is a **privacy-focused AI answering engine** that runs e"
+    },
+    {
+      "id": 988169305,
+      "repo": "YuanDevTeam/OneXray",
+      "url": "https://github.com/YuanDevTeam/OneXray",
+      "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "custom-routing",
+        "dart",
+        "flutter",
+        "ios",
+        "linux",
+        "macos",
+        "proxy-client",
+        "remnawave",
+        "smart-routing",
+        "vpn-client",
+        "windows",
+        "xray",
+        "xray-core"
+      ],
+      "stars": 885,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"96\" alt=\"OneXray logo\">\n</p>\n\n<h1 align=\"center\">OneXray</h1>\n\n<p align=\"center\">\n  An open-source Xray-core client for phones, tablets and desktops.\n</p>\n\n<p align=\"center\">\n  English · <a href=\"./readme/README.zh_CN.md\">简体中文</a> · <a href=\"./readme/README.ru.md\">Русский</a>\n</p>\n\n<p align=\"center\"><strong>Download from the official stores</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://apps.apple.com/us/app/onexray/id6745748773\"><img src=\"./readme/store-badges/en/app-store.svg\" height=\"48\" align=\"middle\" alt=\"Download on the App Store\"></a>&nbsp;\n  <a href=\"https://play.google.com/store/apps/details?id=net.yuandev.onexray\"><img src=\"./readme/store-badges/en/google-play.png\" height=\"72\" align=\"middle\" alt=\"Get it on Google Play\"></a>&nbsp;\n  <a href=\"https://apps.microsoft.com/detail/9NJ0MVHW215D\"><img src=\"./readme/store-badges/en/microsoft-store.svg\" height=\"48\" align=\"middle\" alt=\"Get it from Microsoft Store\"></a>\n</p>\n\n<"
+    },
+    {
+      "id": 193681686,
+      "repo": "netchx/netch",
+      "url": "https://github.com/netchx/netch",
+      "description": "A simple proxy client",
+      "language": "C#",
+      "topics": [
+        "fullcone",
+        "netch",
+        "netfiltersdk",
+        "shadowsocks",
+        "shadowsocksr",
+        "socks",
+        "tun2socks",
+        "vless",
+        "vmess"
+      ],
+      "stars": 17960,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"Netch.App/Assets/Netch.png\" width=\"112\" alt=\"Netch\" />\n</p>\n\n<h1 align=\"center\">Netch</h1>\n\n<p align=\"center\">\n  专为游戏加速打造的 Windows x64 开源网络代理客户端\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/NetchX/Netch/actions/workflows/build.yml\"><img src=\"https://github.com/NetchX/Netch/actions/workflows/build.yml/badge.svg?branch=v2\" alt=\"Build\" /></a>\n  <a href=\"https://github.com/NetchX/Netch/releases\"><img src=\"https://img.shields.io/github/v/release/NetchX/Netch?include_prereleases&style=flat-square\" alt=\"Release\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPLv3-blue?style=flat-square\" alt=\"GPLv3\" /></a>\n  <img src=\"https://img.shields.io/badge/platform-Windows%20x64-0078D6?style=flat-square\" alt=\"Windows x64\" />\n</p>\n\n<p align=\"center\">\n  <b>简体中文</b> · <a href=\"README.en.md\">English</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#快速开始\">快速开始</a> ·\n  <a href=\"#核心特性\">核心特性</a> ·\n  <a href=\"#工作模式\">工作模式</a> ·\n  <a href=\"#支持协议\">支持协议</a>"
+    },
+    {
+      "id": 1408485817,
+      "repo": "N0pperabo/conectiveVpn",
+      "url": "https://github.com/N0pperabo/conectiveVpn",
+      "description": "Multi-engine Anti-Censorship & VPN for Windows (Xray, Psiphon, Wintun) | فیلترشکن چندموتوره ویندوز | Многомоторный VPN для Windows | Windows 多引擎抗封锁 VPN",
+      "language": "Python",
+      "topics": [],
+      "stars": 9,
+      "readme_snippet": "# Conective\n\n<p align=\"center\">\n  <strong>High-Performance, Multi-Engine Anti-Censorship & VPN Desktop Client for Windows</strong>\n  <br />\n  <strong>کلاینت دسکتاپ پرسرعت، چندموتوره و پیشرفته عبور از فیلترینگ برای ویندوز</strong>\n  <br />\n  <strong>Высокопроизводительный многомоторный десктоп-клиент для обхода цензуры и VPN для Windows</strong>\n  <br />\n  <strong>高性能、多引擎 Windows 桌面端抗封锁与 VPN 客户端</strong>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Language-Go%201.22+-00ADD8?style=for-the-badge&logo=go\" alt=\"Go\" />\n  <img src=\"https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=for-the-badge&logo=windows\" alt=\"Windows\" />\n  <img src=\"https://img.shields.io/badge/Core-Xray--core%20v1.26+-blue?style=for-the-badge\" alt=\"Xray\" />\n  <img src=\"https://img.shields.io/badge/Engine-Psiphon%20%2F%20Aether-orange?style=for-the-badge\" alt=\"Psiphon\" />\n  <img src=\"https://img.shields.io/badge/Driver-Wintun%20TUN%20Adapter-darkgreen?style=for-the-ba"
+    },
+    {
+      "id": 1375698116,
+      "repo": "AmirHBuilds/fuckjoin",
+      "url": "https://github.com/AmirHBuilds/fuckjoin",
+      "description": "Telegram userbot that auto-joins required channels, fetches the media for you, then leaves them after a while",
+      "language": "Python",
+      "topics": [
+        "asyncio",
+        "auto-joiner",
+        "bypass-tools",
+        "docker",
+        "docker-compose",
+        "floodwait",
+        "media-downloader",
+        "mtproto",
+        "telegram",
+        "telegram-automation-bot",
+        "telethon",
+        "userbot"
+      ],
+      "stars": 76,
+      "readme_snippet": "<div align=\"center\">\n\n# ⚡ fuckjoin\n\n### Tired of joining 10 garbage Telegram channels just to watch one video? We are too.\n\nSend any bot link. Get your video. Never join a spam channel again.\n\n[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://python.org)\n[![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)\n[![Telegram](https://img.shields.io/badge/Telethon-MTProto-blueviolet?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/LonamiWebs/Telethon)\n[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)\n\n---\n\n<!-- HERO ASSET: Recommended Size: 1280x640px or 1280x720px (Optimized GIF / WebM under 5MB) -->\n<img src=\"assets/hero-demo.gif\" alt=\"fuckjoin in action\" width=\"100%\" />\n\n</div>\n\n---\n\n## 💡 What is fuckjoin?\n\nTelegram is flooded with file lockers demanding:\n> *\"You must join Ch"
+    },
+    {
+      "id": 1412969730,
+      "repo": "JohnWatsoon/WatTunnel",
+      "url": "https://github.com/JohnWatsoon/WatTunnel",
+      "description": "Fast, encrypted TCP/UDP tunnel that keeps working when the network only lets ping through. ICMP, UDP, TCP, TLS, WebSocket, HTTP/2 and gRPC carriers in one process.",
+      "language": "Go",
+      "topics": [
+        "anti-censorship",
+        "censorship-circumvention",
+        "cloudflare",
+        "ech",
+        "golang",
+        "icmp-tunnel",
+        "internet-freedom",
+        "iran",
+        "iran-internet",
+        "ping-tunnel",
+        "port-forwarding",
+        "reality",
+        "shadowsocks",
+        "tunnel",
+        "tunnel-server",
+        "tunneling",
+        "vless",
+        "vpn",
+        "wireguard",
+        "xray"
+      ],
+      "stars": 172,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"docs/img/banner.jpg\" alt=\"WatTunnel: stay connected, even when only ping gets through\" width=\"100%\">\n\n# 🪁 WatTunnel\n\n**Encrypted Iran ↔ Kharej port forwarding that keeps working when the network is filtered, even when only ping gets through.**\n\n[![Release](https://img.shields.io/badge/release-v4.1.1-blue?style=flat-square)](https://github.com/JohnWatsoon/WatTunnel/releases)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)\n[![Go](https://img.shields.io/badge/Go-1.26-00ADD8?style=flat-square&logo=go)](go.mod)\n![Platform](https://img.shields.io/badge/platform-linux%20amd64%20%7C%20arm64%20%7C%20windows-lightgrey?style=flat-square)\n[![Telegram Channel](https://img.shields.io/badge/Channel-@WatxDev-26A5E4?style=flat-square&logo=telegram)](https://t.me/WatxDev)\n[![Telegram](https://img.shields.io/badge/Contact-@watxox-26A5E4?style=flat-square&logo=telegram)](https://t.me/watxox)\n\n**English** · [فارسی](README.fa.md)\n\n<"
     }
   ]
 }
