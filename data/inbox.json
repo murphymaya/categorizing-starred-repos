@@ -592,6 +592,57 @@
       ],
       "stars": 172,
       "readme_snippet": "<div align=\"center\">\n\n<img src=\"docs/img/banner.jpg\" alt=\"WatTunnel: stay connected, even when only ping gets through\" width=\"100%\">\n\n# 🪁 WatTunnel\n\n**Encrypted Iran ↔ Kharej port forwarding that keeps working when the network is filtered, even when only ping gets through.**\n\n[![Release](https://img.shields.io/badge/release-v4.1.1-blue?style=flat-square)](https://github.com/JohnWatsoon/WatTunnel/releases)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)\n[![Go](https://img.shields.io/badge/Go-1.26-00ADD8?style=flat-square&logo=go)](go.mod)\n![Platform](https://img.shields.io/badge/platform-linux%20amd64%20%7C%20arm64%20%7C%20windows-lightgrey?style=flat-square)\n[![Telegram Channel](https://img.shields.io/badge/Channel-@WatxDev-26A5E4?style=flat-square&logo=telegram)](https://t.me/WatxDev)\n[![Telegram](https://img.shields.io/badge/Contact-@watxox-26A5E4?style=flat-square&logo=telegram)](https://t.me/watxox)\n\n**English** · [فارسی](README.fa.md)\n\n<"
+    },
+    {
+      "id": 1338819399,
+      "repo": "openwarpkit/warpscout-android",
+      "url": "https://github.com/openwarpkit/warpscout-android",
+      "description": "🛰️ Independent Android app based on the WarpScout CLI for local Cloudflare WARP endpoint scanning.",
+      "language": "Go",
+      "topics": [],
+      "stars": 200,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"android/app/src/main/res/drawable-nodpi/warpscout_cloud.png\" width=\"200\" alt=\"Облако WarpScout\">\n</p>\n\n<h1 align=\"center\">WarpScout for Android</h1>\n\n<p align=\"center\">Локальное сканирование WARP-адресов и работа с конфигурациями на Android.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/openwarpkit/warpscout-android/actions/workflows/android-ci.yaml\"><img src=\"https://img.shields.io/github/actions/workflow/status/openwarpkit/warpscout-android/android-ci.yaml?branch=android&amp;label=CI\" alt=\"CI\"></a>\n  <a href=\"https://github.com/openwarpkit/warpscout-android/releases/latest\"><img src=\"https://img.shields.io/github/v/release/openwarpkit/warpscout-android?filter=android-v*&amp;label=Release\" alt=\"Release\"></a>\n  <a href=\"https://github.com/openwarpkit/warpscout-android/releases\"><img src=\"https://img.shields.io/github/downloads/openwarpkit/warpscout-android/total\" alt=\"Downloads\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/licen"
+    },
+    {
+      "id": 1256617996,
+      "repo": "Floxu1/UAC-SNI-Spoofer-Android",
+      "url": "https://github.com/Floxu1/UAC-SNI-Spoofer-Android",
+      "description": "Android SNI spoofing VPN tool with VLESS/Trojan config runner, SNI scanner, auto best-ping config selection, Xray, tun2socks, and live logs.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 799,
+      "readme_snippet": "<div align=\"center\">\n\n<img width=\"1672\" height=\"941\" alt=\"UAC SNI Spoofer\" src=\"https://github.com/user-attachments/assets/f99d9c99-a01b-43f7-b3f1-f4077d45cf27\" />\n\n# UAC SNI Spoofer — اندروید\n\n**سه موتور اتصال در یک برنامه‌ی دوزبانه: Xray با کانفیگ خودکار یک‌لمسی، Tor با پل‌های WebTunnel و UAC PoW (سایفون روی وارپ)**\n\n[![Release](https://img.shields.io/github/v/release/Floxu1/UAC-SNI-Spoofer-Android?display_name=tag&sort=semver&label=version&style=flat-square&color=7c3aed)](https://github.com/Floxu1/UAC-SNI-Spoofer-Android/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/Floxu1/UAC-SNI-Spoofer-Android/total?style=flat-square)](https://github.com/Floxu1/UAC-SNI-Spoofer-Android/releases)\n![Android](https://img.shields.io/badge/Android-7.0%2B-green?style=flat-square&logo=android&logoColor=white)\n![targetSdk](https://img.shields.io/badge/targetSdk-35-blue?style=flat-square)\n![Kotlin](https://img.shields.io/badge/Kotlin-Compose-purple?style=flat-square&logo=kotlin)\n[!"
+    },
+    {
+      "id": 1316755412,
+      "repo": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "language": "Rust",
+      "topics": [
+        "android-application",
+        "android-tv",
+        "cloudflare",
+        "connect-ip",
+        "flutter",
+        "gui",
+        "http-proxy",
+        "linux",
+        "macos-application",
+        "masque",
+        "quic",
+        "rust",
+        "socks5",
+        "tunnel",
+        "usque",
+        "vpn",
+        "warp",
+        "windows-application",
+        "wireguard",
+        "zero-trust"
+      ],
+      "stars": 499,
+      "readme_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/branding/usque-readme-banner-dark.png\">\n    <img src=\"assets/branding/usque-readme-banner.png\" alt=\"Usque — Unofficial client compatible with Cloudflare® WARP® services\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  English\n  ·\n  <a href=\"README.zh-CN.md\">简体中文</a>\n  ·\n  <a href=\"README.zh-Hant.md\">繁體中文</a>\n  ·\n  <a href=\"README.ja.md\">日本語</a>\n  ·\n  <a href=\"README.ko.md\">한국어</a>\n  ·\n  <a href=\"README.ru.md\">Русский</a>\n  ·\n  <a href=\"README.fa.md\">فارسی</a>\n</p>\n\n<p align=\"center\">\n  An unofficial client compatible with Cloudflare® WARP® services for Windows, macOS, Linux and Android / Android TV,<br>\n  with a native Flutter interface and a Rust MASQUE engine.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/GeorgeXie2333/usque-app/releases/latest\"><img alt=\"Download the latest release\" src=\"https://img.shields.io/github/v/release/GeorgeXie2333/usque-app?style=for-the-badge&labe"
     }
   ]
 }
