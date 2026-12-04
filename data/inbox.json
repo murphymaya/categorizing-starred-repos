@@ -643,6 +643,65 @@
       ],
       "stars": 499,
       "readme_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/branding/usque-readme-banner-dark.png\">\n    <img src=\"assets/branding/usque-readme-banner.png\" alt=\"Usque — Unofficial client compatible with Cloudflare® WARP® services\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  English\n  ·\n  <a href=\"README.zh-CN.md\">简体中文</a>\n  ·\n  <a href=\"README.zh-Hant.md\">繁體中文</a>\n  ·\n  <a href=\"README.ja.md\">日本語</a>\n  ·\n  <a href=\"README.ko.md\">한국어</a>\n  ·\n  <a href=\"README.ru.md\">Русский</a>\n  ·\n  <a href=\"README.fa.md\">فارسی</a>\n</p>\n\n<p align=\"center\">\n  An unofficial client compatible with Cloudflare® WARP® services for Windows, macOS, Linux and Android / Android TV,<br>\n  with a native Flutter interface and a Rust MASQUE engine.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/GeorgeXie2333/usque-app/releases/latest\"><img alt=\"Download the latest release\" src=\"https://img.shields.io/github/v/release/GeorgeXie2333/usque-app?style=for-the-badge&labe"
+    },
+    {
+      "id": 201188122,
+      "repo": "lively-community/lively",
+      "url": "https://github.com/lively-community/lively",
+      "description": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "desktop",
+        "desktop-wallpaper",
+        "dynamic-desktop",
+        "dynamic-wallpaper",
+        "fluent-design",
+        "live-wallpaper",
+        "screensavers",
+        "wallpaper",
+        "wallpaper-app",
+        "wallpaper-changer",
+        "wallpaper-engine",
+        "wallpaperengine",
+        "wallpapers",
+        "widgets",
+        "windows-10",
+        "windows-11",
+        "windows-app",
+        "winui",
+        "winui3"
+      ],
+      "stars": 20312,
+      "readme_snippet": "\n<p align=\"center\">\n  <img alt=\"Files Logo\" src=\"resources/figma_promo_16x9.jpg\" width=\"450\" />\n  <h2 align=\"center\">Lively Wallpaper</h2>\n  <p align=\"center\">\n    <a href=\"https://livelywallpaper.net\"><img alt=\"Website: livelywallpaper.net\" src=\"https://img.shields.io/badge/Website-livelywallpaper.net-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white\" height=\"40\"></a>\n  </p>\n</p>\n\n[![GitHub release](https://img.shields.io/github/release/rocksdanister/lively/all.svg)](https://github.com/rocksdanister/lively/releases)\n[![Github all releases](https://img.shields.io/github/downloads/rocksdanister/lively/total.svg)](https://github.com/rocksdanister/lively/releases)\n[![GitHub stars](https://img.shields.io/github/stars/rocksdanister/lively.svg)](https://github.com/rocksdanister/lively/stargazers)\n[![Documentation](https://img.shields.io/badge/Docs-WIP-red.svg)](https://github.com/rocksdanister/lively/wiki)\n[![Issues](https://img.shields.io/github/issues/rocksdanister/lively.svg)]("
+    },
+    {
+      "id": 1103321381,
+      "repo": "moein8668-git/Application-Installer",
+      "url": "https://github.com/moein8668-git/Application-Installer",
+      "description": "Portable Windows launcher that installs your usual apps from one ISO, with offline silent-switch detection",
+      "language": "PowerShell",
+      "topics": [],
+      "stars": 3,
+      "readme_snippet": "# Application Installer\n\n![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)\n![Version](https://img.shields.io/badge/Version-2.3.5g-2DD4BF.svg)\n![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)\n![PowerShell 5.1](https://img.shields.io/badge/PowerShell-5.1-5391FE?logo=powershell&logoColor=white)\n![Open Source](https://img.shields.io/badge/Open%20Source-brightgreen.svg)\n\nA portable Windows software launcher for PC repair shops and anyone who sets up the same programs again and again. You prepare a kit once: installers, a checklist and an optional wallpaper. You put it on an ISO, mount the disc on a freshly installed PC and tick the apps you want. The launcher runs them for you, one after another or all together.\n\nIt is two PowerShell scripts and two CMD files. There is nothing to install and nothing to build. The launcher works from the drive it starts from, so the kit keeps working when Windows give"
+    },
+    {
+      "id": 1432238948,
+      "repo": "Erfan-8910/Cmail",
+      "url": "https://github.com/Erfan-8910/Cmail",
+      "description": "📧 A powerful email management platform with custom domain integration, email address creation, multi-domain support, 2FA, and encrypted vault — powered by Cloudflare.",
+      "language": "JavaScript",
+      "topics": [
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "email",
+        "encrypted-vault",
+        "mail-management",
+        "serverless",
+        "two-factor-authentication"
+      ],
+      "stars": 38,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"docs/img/hero-en.svg\" width=\"100%\" alt=\"Cmail — a complete email universe on your own Cloudflare\">\n\n# Cmail\n\n[![Version](docs/img/badge-version.svg)](https://github.com/Erfan-8910/Cmail/releases)\n[![Platform](docs/img/badge-platform.svg)](https://workers.cloudflare.com)\n[![Storage](docs/img/badge-storage.svg)](#the-whole-system-one-diagram)\n[![License](docs/img/badge-license.svg)](LICENSE)\n[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Erfan-8910/Cmail)\n\n**A complete mail ecosystem that lives entirely inside your own Cloudflare account — one worker file, one database, zero servers, zero monthly bills.**\n\n[Deploy guide](docs/DEPLOY.md) · [Usage guide](docs/USAGE.md) · [Releases](https://github.com/Erfan-8910/Cmail/releases) · [فارسی](README.fa.md)\n\n</div>\n\n---\n\n## What is Cmail?\n\nCmail answers a simple question: **why pay rent for a mailbox?**\n\nThe whole ecosystem runs "
     }
   ]
 }
