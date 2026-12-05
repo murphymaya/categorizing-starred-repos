@@ -702,6 +702,26 @@
       ],
       "stars": 38,
       "readme_snippet": "<div align=\"center\">\n\n<img src=\"docs/img/hero-en.svg\" width=\"100%\" alt=\"Cmail — a complete email universe on your own Cloudflare\">\n\n# Cmail\n\n[![Version](docs/img/badge-version.svg)](https://github.com/Erfan-8910/Cmail/releases)\n[![Platform](docs/img/badge-platform.svg)](https://workers.cloudflare.com)\n[![Storage](docs/img/badge-storage.svg)](#the-whole-system-one-diagram)\n[![License](docs/img/badge-license.svg)](LICENSE)\n[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Erfan-8910/Cmail)\n\n**A complete mail ecosystem that lives entirely inside your own Cloudflare account — one worker file, one database, zero servers, zero monthly bills.**\n\n[Deploy guide](docs/DEPLOY.md) · [Usage guide](docs/USAGE.md) · [Releases](https://github.com/Erfan-8910/Cmail/releases) · [فارسی](README.fa.md)\n\n</div>\n\n---\n\n## What is Cmail?\n\nCmail answers a simple question: **why pay rent for a mailbox?**\n\nThe whole ecosystem runs "
+    },
+    {
+      "id": 1483749572,
+      "repo": "mehradbyte/separ",
+      "url": "https://github.com/mehradbyte/separ",
+      "description": "سپر (Separ) — اپلیکیشن رایگان، ۱۰۰٪ آفلاین و متن‌باز ضدفیشینگ و بررسی امنیت اندروید",
+      "language": "Java",
+      "topics": [],
+      "stars": 2,
+      "readme_snippet": "# سپر (Separ) — اپ اندروید متن‌باز ضد فیشینگ برای کاربران ایران\n\nنسخهٔ رسمی فعلی: **`1.2.0`** (`versionCode 22`) · دانلود و پشتیبانی در تلگرام: [@SeparSupport_bot](https://t.me/SeparSupport_bot)  \nپشتیبانی سازگار با نسخه‌های اندروید: **`minSdk 23` (اندروید ۶ مارشمالو) تا `targetSdk 35` (اندروید ۱۵)** — گوشی‌های قدیمی و ارزان‌قیمت ایران کاملاً پوشش داده می‌شوند و گوشی‌های جدیدتر بدون هیچ محدودیتی از امکانات کامل اندروید ۸ تا ۱۵ و Auto Blocker سامسونگ استفاده می‌کنند.\n\n---\n\n## قابلیت‌های نسخهٔ `1.0.0`\n\n1. **سازگاری هوشمند بر اساس نسخهٔ اندروید (`API 23–35`) و برندهای بازار ایران:**\n   - **اندروید ۶ و ۷ (`API 23–25`):** پشتیبانی از کلید سراسری «منابع ناشناس» (`Settings.Secure.INSTALL_NON_MARKET_APPS`) با قابلیت تأیید واقعی (`تأیید شده`).\n   - **اندروید ۸ تا ۱۵ (`API 26–35`):** مسیر کامل مجزا برای هر برنامه (`ACTION_MANAGE_UNKNOWN_APP_SOURCES`) + راهنمای ویژهٔ **Auto Blocker سامسونگ** روی API 34+ (جهت برعکس کلید و هشدار اثر روی بازار/مایکت).\n   - **برندهای تحت پوشش:** سامسونگ، شیائومی/ردمی"
+    },
+    {
+      "id": 1483184272,
+      "repo": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 362,
+      "readme_snippet": "# vibeOS\n\nAn operating system for arm64, written from scratch in Rust — by language models.\n\n![The vibeOS desktop: terminal, system monitor and calculator](docs/screenshots/desktop.png)\n\nvibeOS is an experiment: can today's LLMs build a complete operating system, with a graphical\ndesktop, and keep it small and fast? The code here was written by **Claude Opus 5.5** agents,\norganised and checked by **Claude Fable 5.2** acting as coordinator (briefs, code review,\nverification in QEMU, merges and a few small integration fixes). No code was written by hand:\nthe human part was direction — what to build next, and the decisions the models asked for.\nIt took four days (30 November – 3 December 2026).\n\nIt boots in QEMU (`virt` machine) and uses no third-party code at all: the kernel, the\nlibraries, the programs and the build tool depend only on Rust's `core`, `alloc` and, on the\nhost, `std`.\n\n## How light it is\n\nMeasured on the release build, QEMU with HVF on Apple Silicon, 1 CPU, 512 MiB of RAM"
     }
   ]
 }
