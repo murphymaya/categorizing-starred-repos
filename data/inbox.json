@@ -722,6 +722,61 @@
       "topics": [],
       "stars": 362,
       "readme_snippet": "# vibeOS\n\nAn operating system for arm64, written from scratch in Rust — by language models.\n\n![The vibeOS desktop: terminal, system monitor and calculator](docs/screenshots/desktop.png)\n\nvibeOS is an experiment: can today's LLMs build a complete operating system, with a graphical\ndesktop, and keep it small and fast? The code here was written by **Claude Opus 5.5** agents,\norganised and checked by **Claude Fable 5.2** acting as coordinator (briefs, code review,\nverification in QEMU, merges and a few small integration fixes). No code was written by hand:\nthe human part was direction — what to build next, and the decisions the models asked for.\nIt took four days (30 November – 3 December 2026).\n\nIt boots in QEMU (`virt` machine) and uses no third-party code at all: the kernel, the\nlibraries, the programs and the build tool depend only on Rust's `core`, `alloc` and, on the\nhost, `std`.\n\n## How light it is\n\nMeasured on the release build, QEMU with HVF on Apple Silicon, 1 CPU, 512 MiB of RAM"
+    },
+    {
+      "id": 1368621377,
+      "repo": "Ahmed-Abousaif/Omnidroid",
+      "url": "https://github.com/Ahmed-Abousaif/Omnidroid",
+      "description": "All in one emulator on Android!",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "emulation",
+        "emulator",
+        "libretro",
+        "libretro-frontend",
+        "retro-gaming"
+      ],
+      "stars": 170,
+      "readme_snippet": "# Omnidroid\n\n<p align=\"center\">\n  <a href=\"https://github.com/Ahmed-Abousaif/Omnidroid/releases\"><img src=\"https://img.shields.io/github/v/release/Ahmed-Abousaif/Omnidroid?style=for-the-badge&logo=android&color=3DDC84\" alt=\"Release\"></a>\n  <a href=\"https://github.com/Ahmed-Abousaif/Omnidroid/stargazers\"><img src=\"https://img.shields.io/github/stars/Ahmed-Abousaif/Omnidroid?style=for-the-badge&logo=github&color=FFD700\" alt=\"Stars\"></a>\n  <a href=\"https://discord.gg/vzRWmbB5Z4\"><img src=\"https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n  <a href=\"https://github.com/Ahmed-Abousaif/Omnidroid/blob/master/COPYING\"><img src=\"https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge\" alt=\"License: GPLv3\"></a>\n  <a href=\"https://github.com/Ahmed-Abousaif/omni-libretrodroid\"><img src=\"https://img.shields.io/badge/Graphics-Vulkan%20%7C%20OpenGL%20ES-E63946.svg?style=for-the-badge&logo=vulkan\" alt=\"Vulkan Hardw"
+    },
+    {
+      "id": 1145275131,
+      "repo": "REF4IK/CronyX-",
+      "url": "https://github.com/REF4IK/CronyX-",
+      "description": "Android application for running Windows applications with Wine and Box86/Box64",
+      "language": "C",
+      "topics": [],
+      "stars": 135,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"log.png\" width=\"376\" height=\"128\" alt=\"Win Logo\" />\n\n# CronyX \n\n**Run Windows (x86_64) applications on Android using Wine and Box86/Box64**\n\n[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xQS8XxzJf)\n[![Telegram](https://img.shields.io/badge/Telegram-26A8E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/winlatorruu)\n\n[![Latest Release Downloads](https://img.shields.io/github/downloads/REF4IK/winlator-ref4ik-/latest/total?label=Latest%20Release&color=brightgreen&style=flat-square)](https://github.com/REF4IK/winlator-ref4ik-/releases/latest)\n[![Total Downloads](https://img.shields.io/github/downloads/REF4IK/winlator-ref4ik-/total?label=Total%20Downloads&color=blue&style=flat-square)](https://github.com/REF4IK/winlator-ref4ik-/releases)\n[![Latest Version](https://img.shields.io/github/v/release/REF4IK/winlator-ref4ik-?label=Latest%20Version&color=orange&style=fla"
+    },
+    {
+      "id": 671061529,
+      "repo": "brunodev85/winlator",
+      "url": "https://github.com/brunodev85/winlator",
+      "description": "Android application for running Windows applications with Wine and Box86/Box64",
+      "language": "C",
+      "topics": [],
+      "stars": 20388,
+      "readme_snippet": "<p align=\"center\">\r\n\t<img src=\"logo.png\" width=\"376\" height=\"128\" alt=\"Winlator Logo\" />\r\n</p>\r\n\r\n<p align=\"center\">\r\n\t<a href=\"https://winlator.org/\">\r\n\t\t<img src=\"https://img.shields.io/badge/winlator-website-42a5f5?style=flat-square\" />\r\n\t</a>\r\n\t<a href=\"https://github.com/brunodev85/winlator/releases\">\r\n\t\t<img src=\"https://img.shields.io/github/downloads/brunodev85/winlator/v11.2.0/total.svg?style=flat-square&label=downloads@v11.2\" />\r\n\t</a>\r\n\t<a href=\"https://github.com/brunodev85/winlator/stargazers\">\r\n\t\t<img src=\"https://img.shields.io/github/stars/brunodev85/winlator?style=flat-square&logo=github&color=ffb300\" />\r\n\t</a>\r\n</p>\r\n\r\n# Winlator\r\n\r\nWinlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64.\r\n\r\n# Installation\r\n\r\n1. Download and install the APK (Winlator_11.2.apk) from [GitHub Releases](https://github.com/brunodev85/winlator/releases)\r\n2. Launch the app and wait for the installation process to finish\r\n\r\n----\r\n\r\n[![Pl"
+    },
+    {
+      "id": 337880608,
+      "repo": "AliByte01/TermuxTheme",
+      "url": "https://github.com/AliByte01/TermuxTheme",
+      "description": "TermuxTheme, This will change your termux theme from black and white to look awesome very greatfully color like in JARVIS",
+      "language": "Shell",
+      "topics": [
+        "termux",
+        "termux-color",
+        "termux-hacking",
+        "termuxcolor",
+        "termuxintermux",
+        "termuxjarvis",
+        "termuxtheme"
+      ],
+      "stars": 130,
+      "readme_snippet": "<p align=\"center\">\n<a href=\"https://bajetech.org/\"><img title=\"MADE IN NIGERIA\" src=\"https://img.shields.io/badge/-MADE%20IN%20NIGERIA-green%2Cwhite%2Cgreen\"></a>\n</p>\n<p align=\"center\">\n<a href=\"https://bajetech.org/\"><img title=\"MADE IN NIGERIA\" src=\"https://img.shields.io/badge/Termux-Theme-green.svg\"></a>\n<a href=\"https://bajetech.org/\"><img title=\"Version\" src=\"https://img.shields.io/badge/Version-1.5-green.svg?style=flat-square\"></a>\n\n</p>\n<p align=\"center\">\n<a href=\"https://bajetech.org/\"><img title=\"Termux-Theme\" src=\"https://1.bp.blogspot.com/-lyW6zU967fQ/YCLR5v9IqaI/AAAAAAAAAK8/h24GbpmFmjAkZmYE4t6ZKlFAHiE2OU2lQCLcBGAsYHQ/s1280/20210209_191606_0000.png\"></a>\n</p>\n<p align=\"center\">\n<a href=\"https://github.com/AliByte01\"><img title=\"Github\" src=\"https://img.shields.io/badge/Github-AliByte01-brightgreen?style=for-the-badge&logo=github\"></a>\n<img title=\"YouTube\" src=\"https://img.shields.io/badge/YouTube-BajeTech-red?style=for-the-badge&logo=Youtube\"></a>\n\n## What's this used for?"
     }
   ]
 }
