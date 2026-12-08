@@ -777,6 +777,26 @@
       ],
       "stars": 130,
       "readme_snippet": "<p align=\"center\">\n<a href=\"https://bajetech.org/\"><img title=\"MADE IN NIGERIA\" src=\"https://img.shields.io/badge/-MADE%20IN%20NIGERIA-green%2Cwhite%2Cgreen\"></a>\n</p>\n<p align=\"center\">\n<a href=\"https://bajetech.org/\"><img title=\"MADE IN NIGERIA\" src=\"https://img.shields.io/badge/Termux-Theme-green.svg\"></a>\n<a href=\"https://bajetech.org/\"><img title=\"Version\" src=\"https://img.shields.io/badge/Version-1.5-green.svg?style=flat-square\"></a>\n\n</p>\n<p align=\"center\">\n<a href=\"https://bajetech.org/\"><img title=\"Termux-Theme\" src=\"https://1.bp.blogspot.com/-lyW6zU967fQ/YCLR5v9IqaI/AAAAAAAAAK8/h24GbpmFmjAkZmYE4t6ZKlFAHiE2OU2lQCLcBGAsYHQ/s1280/20210209_191606_0000.png\"></a>\n</p>\n<p align=\"center\">\n<a href=\"https://github.com/AliByte01\"><img title=\"Github\" src=\"https://img.shields.io/badge/Github-AliByte01-brightgreen?style=for-the-badge&logo=github\"></a>\n<img title=\"YouTube\" src=\"https://img.shields.io/badge/YouTube-BajeTech-red?style=for-the-badge&logo=Youtube\"></a>\n\n## What's this used for?"
+    },
+    {
+      "id": 248290531,
+      "repo": "TDesktop-x64/tdesktop",
+      "url": "https://github.com/TDesktop-x64/tdesktop",
+      "description": "64Gram (unofficial Telegram Desktop)",
+      "language": "C++",
+      "topics": [],
+      "stars": 3063,
+      "readme_snippet": "﻿# 64Gram – Based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop)\n\nThe source code is published under GPLv3 with OpenSSL exception, the license is available [here][license].\n\n[![Preview of 64Gram][preview_image]][preview_image_url]\n\n## Project Goal\n\nProvide Windows 64bit build with some enhancements.\n\n~~Cause official Telegram Desktop do not provide Windows 64bit build, so [Project TDesktop x64](https://github.com/TDesktop-x64) is aimed at provide Windows native x64 build(with few enhancements) to everybody.~~\n\n## Roadmap\n\nNo Roadmap? Yes.\n\n## [Features](features.md)\n\n## Supported systems\n\nWindows 7 and above\n\nLinux 64 bit\n\nmacOS > 10.12 and above\n\nThe latest version is available on the [Release](https://github.com/TDesktop-x64/tdesktop/releases) page.\n\n## Localization\n\nIf you want to translate this project, **Just Do It!**\n\nCreate a Pull Request: [Localization Repo](https://github.com/TDesktop-x64/Localization).\n\n**Here is a project [translation template](https://gi"
+    },
+    {
+      "id": 1465096154,
+      "repo": "onekb/OpenUU",
+      "url": "https://github.com/onekb/OpenUU",
+      "description": "",
+      "language": "Swift",
+      "topics": [],
+      "stars": 1653,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"./apps/macos/Resources/BrandMark.png\" width=\"92\" alt=\"OpenUU Logo\" />\n</p>\n\n<h1 align=\"center\">OpenUU</h1>\n\n<p align=\"center\">\n  <b>English</b> · <a href=\"./README.zh-CN.md\">简体中文</a> · <a href=\"https://openuu.1kb.ren\">Website</a>\n</p>\n\n<p align=\"center\">\n  <b>Free, open-source remote desktop that can put a single app from another computer on your screen as a real window.</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/onekb/OpenUU/releases/latest\"><img src=\"https://img.shields.io/github/v/release/onekb/OpenUU?style=flat-square&color=18181b&label=Release\" alt=\"Latest Release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-3f3f46?style=flat-square\" alt=\"MIT License\" /></a>\n  <a href=\"https://github.com/onekb/OpenUU/stargazers\"><img src=\"https://img.shields.io/github/stars/onekb/OpenUU?style=flat-square&color=18181b\" alt=\"GitHub Stars\" /></a>\n</p>\n\n<p align=\"center\">\n  <b><a href=\"https://github.com/onekb/OpenUU/re"
     }
   ]
 }
