@@ -797,6 +797,104 @@
       "topics": [],
       "stars": 1653,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"./apps/macos/Resources/BrandMark.png\" width=\"92\" alt=\"OpenUU Logo\" />\n</p>\n\n<h1 align=\"center\">OpenUU</h1>\n\n<p align=\"center\">\n  <b>English</b> · <a href=\"./README.zh-CN.md\">简体中文</a> · <a href=\"https://openuu.1kb.ren\">Website</a>\n</p>\n\n<p align=\"center\">\n  <b>Free, open-source remote desktop that can put a single app from another computer on your screen as a real window.</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/onekb/OpenUU/releases/latest\"><img src=\"https://img.shields.io/github/v/release/onekb/OpenUU?style=flat-square&color=18181b&label=Release\" alt=\"Latest Release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-3f3f46?style=flat-square\" alt=\"MIT License\" /></a>\n  <a href=\"https://github.com/onekb/OpenUU/stargazers\"><img src=\"https://img.shields.io/github/stars/onekb/OpenUU?style=flat-square&color=18181b\" alt=\"GitHub Stars\" /></a>\n</p>\n\n<p align=\"center\">\n  <b><a href=\"https://github.com/onekb/OpenUU/re"
+    },
+    {
+      "id": 1488495873,
+      "repo": "mobinbiback/Vitrina",
+      "url": "https://github.com/mobinbiback/Vitrina",
+      "description": "Open-source client-side Instagram Story, Post & Carousel Studio for online shops (9:16, 3:4, 4:5) — استودیو متن‌باز ساخت استوری و پست فروشگاه آنلاین",
+      "language": "HTML",
+      "topics": [],
+      "stars": 3,
+      "readme_snippet": "<div dir=\"rtl\">\n\n# ✨ Vitrina (ویترینا) — استودیو متن‌باز طراحی استوری، پست و کاروسل آنلاین‌شاپ\n\n**ویترینا** یک استودیوی طراحی تحت‌وب، سریع و کاملاً **محلی در مرورگر (100% Client-Side)** برای فروشگاه‌های آنلاین و پیج‌های اینستاگرام است. بدون نیاز به فتوشاپ یا نصب اپلیکیشن، در چند ثانیه استوری، پست و اسلاید کاروسل ادیتوریال باکیفیت 2K/4K بسازید.\n\n🔗 **[اجرای آنلاین دمو (GitHub Pages)](https://mobinbiback.github.io/Vitrina/)**\n\n---\n\n### 🎯 ویژگی‌های نسخه متن‌باز (Open Edition)\n\n- **۸ قالب ادیتوریال پرکاربرد:**\n  1. محصول روزانه (همراه با قیمت، تخفیف و رنگ‌های موجود)\n  2. کاور استودیو (با برچسب آفر)\n  3. مقایسه ۲ آیتم\n  4. گرید ۳ محصول\n  5. تگ و بارکد آرشیو\n  6. راهنمای سایز و قواره\n  7. اسکرین چت دایرکت مشتری\n  8. نظر و رضایت خریدار (UGC)\n- **۳ فرمت استاندارد اینستاگرام:** استوری (`9:16`)، پست (`3:4`) و فید (`4:5`)\n- **۵ تم استودیویی هماهنگ:** استخوانی مجله‌ای، شنی آرشیوی، زمردی شب، مشکی مخملی و آلاباستر گالری\n- **طراحی بهینه برای موبایل:** اسکرول روان در گالری و فرم + حالت اختصاصی جابه‌جای"
+    },
+    {
+      "id": 1487696307,
+      "repo": "Monfaredz/Zcode",
+      "url": "https://github.com/Monfaredz/Zcode",
+      "description": "",
+      "language": "HTML",
+      "topics": [],
+      "stars": 22,
+      "readme_snippet": "<div align=\"center\">\n\n# 🎬 Z Code UI — Unified Edition\n\n**رابط کاربری سبک، یکپارچه و مدرن برای جستجو، فیلتر پخش و تماشای فیلم و سریال**\n\n![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)\n![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-FCD535?style=for-the-badge)\n![UI](https://img.shields.io/badge/Design-Cinema%20%2B%20Liquid%20Glass-0B0B0B?style=for-the-badge)\n\n</div>\n\n---\n\n## ✨ پیش‌نمایش (Preview)\n\n<p align=\"center\">\n  <img src=\"./assets/preview.png\" alt=\"Z Code UI Home & Hero Slider\" width=\"100%\" />\n</p>\n\n<details>\n<summary>🔍 مشاهدهٔ پیش‌نمایش جستجوی زنده و فیلتر پخش در مرورگر</summary>\n<br />\n<p align=\"center\">\n  <img src=\"./assets/search.png\" alt=\"Z Code UI Live AJAX Search & Playback Filter\" width=\"100%\" />\n</p>\n</details>\n\n---\n\n## 🚀 ویژگی‌ها\n\n- **کاتالوگ و جستجوی یکپارچه**: تمام فیلم‌ها و سریال‌ها در یک صفحه جمع‌آوری شده و با تایپ در پنجرهٔ جستجو، نتایج به‌صورت زنده نمایش داده می‌شوند.\n- **فیلتر وضع"
+    },
+    {
+      "id": 1320045054,
+      "repo": "alirostami01/Persian-Streams",
+      "url": "https://github.com/alirostami01/Persian-Streams",
+      "description": "Persian Streams is a Stremio addon for Persian and Iranian movies and TV series, offering streaming links, Persian dubbed content, subtitles, and media sources from Iranian providers.",
+      "language": "JavaScript",
+      "topics": [
+        "cloudflare-workers",
+        "iranian-media",
+        "iranian-movies",
+        "iranian-series",
+        "javascript",
+        "movie-streaming",
+        "nodejs",
+        "persian",
+        "persian-movies",
+        "persian-series",
+        "persian-subtitles",
+        "streaming",
+        "streaming-links",
+        "stremio",
+        "stremio-addon",
+        "stremio-addons",
+        "tv-series"
+      ],
+      "stars": 24,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/icons/logo.png\" alt=\"Persian Streams\" width=\"220\" />\n</p>\n\n<h1 align=\"center\">Persian Streams</h1>\n\n<p align=\"center\">\n  افزونه غیررسمی استرمیو (Stremio) برای پخش فیلم و سریال‌های ایرانی با زیرنویس فارسی\n</p>\n\n<p align=\"center\">\n  اگر این افزونه برایت مفید بوده، با حمایتت کمک کن پروژه زنده، سریع و به‌روز بماند ❤️<br />\n  <strong>حمایت از پروژه:</strong>\n  <a href=\"https://alirostami.com/support\">alirostami.com/support</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Stremio-Addon-blue?style=flat-square\" alt=\"Stremio Addon\" />\n  <img src=\"https://img.shields.io/badge/Node.js-20.18.1%2B-green?style=flat-square\" alt=\"Node.js\" />\n  <img src=\"https://img.shields.io/badge/Cloudflare-Workers-orange?style=flat-square\" alt=\"Cloudflare Workers\" />\n  <img src=\"https://img.shields.io/badge/Manifest-v1.6.1-purple?style=flat-square\" alt=\"Manifest Version\" />\n  <img src=\"https://img.shields.io/badge/License-Apache--2.0-yellow?style=flat-squar"
+    },
+    {
+      "id": 1422274350,
+      "repo": "clubapp8/8vpn",
+      "url": "https://github.com/clubapp8/8vpn",
+      "description": "",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 375,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"banners/github-banner-en.png\" alt=\"8 VPN\" width=\"100%\">\n\n**English · [فارسی](README.fa.md) · [日本語](README.ja.md)**\n\n[![Latest release](https://img.shields.io/github/v/release/clubapp8/8vpn?label=latest%20release&logo=github)](https://github.com/clubapp8/8vpn/releases/latest)\n[![Telegram](https://img.shields.io/badge/Telegram-@Clubapp8-26A5E4?logo=telegram&logoColor=white)](https://t.me/Clubapp8)\n[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)\n![Version](https://img.shields.io/badge/version-8.8-brightgreen)\n![Platform](https://img.shields.io/badge/platform-Android%208%2B-3DDC84?logo=android&logoColor=white)\n![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)\n\n</div>\n\n---\n\n# 8 VPN — English\n\nA lightweight Android VPN client built on the **Aether** core, with **sing-box** (libbox) as the default TUN engine and **hev-socks5-tunnel** as the fallback.\nJetpack Compose, Material 3, dark b"
+    },
+    {
+      "id": 1167979700,
+      "repo": "4n0nymou3/tcb",
+      "url": "https://github.com/4n0nymou3/tcb",
+      "description": "👽 TCB ... A browser-based VLESS & Trojan config generator and Telegram WEB proxy package builder for Cloudflare Workers & Pages — no VPS required.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 56,
+      "readme_snippet": "<div align=\"center\">\n\n[**فارسی**](README.md) | [English](README_EN.md)\n\n</div>\n\n<div align=\"right\" dir=\"rtl\">\n\n# Tunnel Config Builder (TCB) v7.3\n\nابزار ساخت کانفیگ VLESS و Trojan و بسته‌ی راه‌اندازی Telegram Web Proxy برای Cloudflare Workers و Cloudflare Pages — بدون نیاز به VPS یا سرور شخصی\n\n## معرفی\n\nTunnel Config Builder یک ابزار تحت وب است که به شما امکان می‌دهد بدون هیچ هزینه‌ای و تنها با استفاده از سرویس رایگان Cloudflare Workers یا Cloudflare Pages، کانفیگ‌های VLESS و Trojan بسازید و همچنین بسته و تنظیمات لازم برای راه‌اندازی Telegram Web Proxy را تولید کنید. ساخت کانفیگ‌ها و تنظیمات پروکسی تلگرام در همین صفحه انجام می‌شود و راهنمای استقرار روی Cloudflare در همین README آمده است.\n\n## ویژگی‌ها\n\n- پشتیبانی همزمان از دو پروتکل VLESS و Trojan روی یک Worker یا Pages واحد — با قابلیت انتخاب فقط VLESS، فقط Trojan یا هر دو به‌صورت همزمان\n- **پشتیبانی از استقرار روی Cloudflare Pages در کنار Cloudflare Workers** — کد یکسان روی هر دو سرویس اجرا می‌شود؛ برای Pages کافیست فایل ZIP حاوی `_wo"
+    },
+    {
+      "id": 1206390571,
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "stars": 124882,
+      "readme_snippet": "<div align=\"center\">\n  <h1><sub><img src=\"docs/logo.png\" alt=\"\" width=\"36\" height=\"36\" /></sub> VoiceStudio</h1>\n  <p>\n    <a href=\"https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/28176\" alt=\"Trendshift badge showing where VoiceStudio ranks among trending repositories\" width=\"220\" height=\"48\" /></a>\n  </p>\n  <h2>AI voice studio. On your device.</h2>\n  <h3>Clone, design, dub, dictate, transcribe and narrate in 646 languages.</h3>\n  <p>Runs on your laptop, desktop, servers, phone, tablets and more</p>\n  <p>\n    <a href=\"https://voicestudio.sh/?utm_source=github&utm_medium=readme&utm_campaign=project\">Website</a> ·\n    <a href=\"https://github.com/debpalash/VoiceStudio/releases/latest\">Download</a> ·\n    <a href=\"#get-started\">Get started</a> ·\n    <a href=\"#documentation\">Docs</a> ·\n    <a href=\"https://voicestu"
     }
   ]
 }
