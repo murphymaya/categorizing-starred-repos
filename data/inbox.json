@@ -971,6 +971,102 @@
       ],
       "stars": 3,
       "readme_snippet": "<a name=\"top\"></a>\n\n<div align=\"center\">\n\n[English](README.en.md) · **فارسی**\n\n# پالین | PALIN\n\n### پیامک‌های مهم، بدون شلوغی.\n\nپالین یه برنامه پیامک هوشمند، سریع و متن‌باز برای اندرویده؛ با هوش مصنوعی فارسی،<br>\nپیام‌های تبلیغاتی رو از پیام‌های مهمت جدا می‌کنه و از انتخاب‌های خودت یاد می‌گیره.\n\n[![دانلود آخرین نسخه رسمی](https://img.shields.io/badge/DOWNLOAD-APK-3159B7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/palin-app/android/releases/latest)\n\n[![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-23855A?style=flat-square&logo=android&logoColor=white)](#download)\n[![On-device AI](https://img.shields.io/badge/AI-On--device-6957C9?style=flat-square)](#palin-ai)\n[![No internet permission](https://img.shields.io/badge/Internet%20permission-None-176C78?style=flat-square)](#privacy)\n[![Persian and English](https://img.shields.io/badge/Language-FA%20%7C%20EN-45618D?style=flat-square)](README.en.md)\n[![Apache 2.0](https://img.shields.io/badge/License-Apache"
+    },
+    {
+      "id": 983345476,
+      "repo": "Zie619/n8n-workflows",
+      "url": "https://github.com/Zie619/n8n-workflows",
+      "description": "all of the workflows of n8n i could find (also from the site itself)",
+      "language": "Python",
+      "topics": [],
+      "stars": 57452,
+      "readme_snippet": "# n8n Workflow Collection\r\n\r\n<div align=\"center\">\r\n\r\n![n8n Workflows](https://img.shields.io/badge/n8n-Workflows-orange?style=for-the-badge&logo=n8n)\r\n![Workflows](https://img.shields.io/badge/Workflows-4343+-blue?style=for-the-badge)\r\n![Integrations](https://img.shields.io/badge/Integrations-365+-green?style=for-the-badge)\r\n![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)\r\n[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/zie619)\r\n\r\n### The Ultimate Collection of n8n Automation Workflows\r\n\r\n**[Browse Online](https://zie619.github.io/n8n-workflows)** · **[Documentation](#documentation)** · **[Contributing](#contributing)** · **[License](#license)**\r\n\r\n</div>\r\n\r\n## What's New\r\n\r\n### Latest Updates (November 2025)\r\n- **Enhanced Security**: Full security audit completed, all CVEs resolved\r\n- **Docker Support**: Multi-platform builds for linux/a"
+    },
+    {
+      "id": 1473001050,
+      "repo": "cheipstudio-cmyk/cheip-os",
+      "url": "https://github.com/cheipstudio-cmyk/cheip-os",
+      "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
+      "language": "Rust",
+      "topics": [
+        "e-waste",
+        "lumia",
+        "mainline-linux",
+        "mobile-linux",
+        "operating-system",
+        "postmarketos",
+        "rust",
+        "slint",
+        "wayland",
+        "windows-phone"
+      ],
+      "stars": 1088,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/banner.jpg\" alt=\"Cheip OS on a tablet and two phones: the home with its widgets and the Mail app\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://cheipstudio-cmyk.github.io/cheip-os/\"><b>Website</b></a> ·\n  <a href=\"https://cheipstudio-cmyk.github.io/cheip-os/install.html\"><b>Installer</b></a> ·\n  <a href=\"https://cheipstudio-cmyk.github.io/cheip-os/it/\">Italiano</a> ·\n  <a href=\"https://cheipstudio-cmyk.github.io/cheip-os/demo/\"><b>Live demo</b></a> ·\n  <a href=\"https://t.me/cheipos\"><b>Telegram group</b></a> ·\n  <a href=\"https://github.com/cheipstudio-cmyk/cheip-os/releases/latest\">Latest release</a> ·\n  <a href=\"https://buymeacoffee.com/M12oPyJwty\"><b>Donate</b></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://buymeacoffee.com/M12oPyJwty\"><img src=\"https://img.shields.io/badge/%E2%9D%A4%20Donate-support%20Cheip%20OS-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black\" alt=\"Donate: support Cheip OS\" height=\"44\"></a>\n</p>\n<p align="
+    },
+    {
+      "id": 1403682151,
+      "repo": "sadult/umbra",
+      "url": "https://github.com/sadult/umbra",
+      "description": "Umbra — music, in the dark. A local-first, lossless-friendly music player for Windows, wrapped in liquid glass.",
+      "language": "Python",
+      "topics": [],
+      "stars": 32,
+      "readme_snippet": "<div align=\"center\">\n\n<a href=\"https://github.com/sadult/umbra\"><img src=\"docs/cover.png\" alt=\"Umbra — music, in the dark.\" width=\"100%\"></a>\n\n<br>\n<br>\n\n<img src=\"umbra/assets/umbra.png\" width=\"96\" alt=\"Umbra\">\n\n<h1>Umbra</h1>\n\n<p><b>music, in the dark.</b></p>\n<p>A local-first, lossless-friendly music player for Windows<br>with a calm, dark, glass interface.</p>\n\n<!-- release & downloads -->\n<a href=\"https://github.com/sadult/umbra/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/sadult/umbra?style=for-the-badge&logo=github&label=release&color=ffb25c&labelColor=141210\"></a>\n<a href=\"https://github.com/sadult/umbra/releases\"><img alt=\"Downloads\" src=\"https://img.shields.io/github/downloads/sadult/umbra/total?style=for-the-badge&logo=windows&label=downloads&color=ffb25c&labelColor=141210\"></a>\n<a href=\"https://github.com/sadult/umbra/actions/workflows/build.yml\"><img alt=\"Build\" src=\"https://img.shields.io/github/actions/workflow/status/sadult/umb"
+    },
+    {
+      "id": 1449695486,
+      "repo": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "stars": 6899,
+      "readme_snippet": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br>\n  Written from scratch in Rust, for Windows and now macOS.\n</p>\n\n<table align=\"center\">\n  <tr>\n    <td align=\"center\" width=\"25%\"><h3>0.1 s</h3>to open a folder of 100,000 files<br><sub>File Explorer: 1.15 s</sub>"
+    },
+    {
+      "id": 1489890511,
+      "repo": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "stars": 9291,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/idroid-logo.svg\" alt=\"iDroid\" width=\"96\" height=\"96\">\n</p>\n\n<h1 align=\"center\">iDroid</h1>\n\n<p align=\"center\">\n  Run unmodified iOS natively on Android, inside an ordinary app.<br>\n  No flashing. No root. No CPU emulation.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://idroid.run/\">Website</a> ·\n  <a href=\"https://github.com/tiann/iDroid/releases/latest\">Download APK</a> ·\n  <a href=\"https://youtube.com/shorts/Af5EwiU-crM\">Demo Video</a> ·\n  <a href=\"KNOWN-ISSUES.md\">Known Issues</a> ·\n  <a href=\"https://github.com/tiann/iDroid/discussions\">Discussions</a>\n</p>\n\n---\n\niDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively\non your phone's arm64 CPU, inside an ordinary app, without root or flashing. There is no CPU\nemulation and no hypervisor: a small program, `ikernel`, stands in for Apple's XNU kernel.\n\n> **Work in progress.** Expect rough edges and missing features. iDroid contains no Apple\n> software: the app down"
+    },
+    {
+      "id": 1491157501,
+      "repo": "hoseinmontazer/easy-passwall",
+      "url": "https://github.com/hoseinmontazer/easy-passwall",
+      "description": "",
+      "language": "HTML",
+      "topics": [],
+      "stars": 8,
+      "readme_snippet": "**English** · [فارسی](README.fa.md)\n\n# easy-passwall\n\nA minimal, one-button, large-text web app (PWA) to switch [PassWall / PassWall2](https://github.com/xiaorouji/openwrt-passwall2) on and off from any phone — no LuCI, no technical knowledge needed. It runs on the router itself (`uhttpd` + two small CGI shell scripts). No cloud, no extra packages.\n\n> The interface is in **Persian (RTL)**. All user-facing strings live in `www/easy/index.html` and `www/easy/settings.html`, so translating is a matter of editing those two files.\n\n## Features\n\n**Main screen (for everyday users)**\n- One big on/off button and a single plain-language status line, colour-coded: green (connected), grey (off), orange (connecting), red (not on home Wi-Fi)\n- Real connectivity check performed from the phone, not just \"service enabled\"\n- \"Not working? Help\" sheet:\n  - **Restart** – restarts PassWall\n  - **Try another route** – switches servers one by one in the background and *tests each one*, keeping the first that"
     }
   ]
 }
