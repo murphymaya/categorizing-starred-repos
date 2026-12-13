@@ -1067,6 +1067,60 @@
       "topics": [],
       "stars": 8,
       "readme_snippet": "**English** · [فارسی](README.fa.md)\n\n# easy-passwall\n\nA minimal, one-button, large-text web app (PWA) to switch [PassWall / PassWall2](https://github.com/xiaorouji/openwrt-passwall2) on and off from any phone — no LuCI, no technical knowledge needed. It runs on the router itself (`uhttpd` + two small CGI shell scripts). No cloud, no extra packages.\n\n> The interface is in **Persian (RTL)**. All user-facing strings live in `www/easy/index.html` and `www/easy/settings.html`, so translating is a matter of editing those two files.\n\n## Features\n\n**Main screen (for everyday users)**\n- One big on/off button and a single plain-language status line, colour-coded: green (connected), grey (off), orange (connecting), red (not on home Wi-Fi)\n- Real connectivity check performed from the phone, not just \"service enabled\"\n- \"Not working? Help\" sheet:\n  - **Restart** – restarts PassWall\n  - **Try another route** – switches servers one by one in the background and *tests each one*, keeping the first that"
+    },
+    {
+      "id": 519577891,
+      "repo": "upscayl/upscayl",
+      "url": "https://github.com/upscayl/upscayl",
+      "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "electron",
+        "esrgan",
+        "gigapixel",
+        "gigapixel-images",
+        "image",
+        "image-upscaling",
+        "topaz",
+        "upscale",
+        "upscalerimage",
+        "upscayl"
+      ],
+      "stars": 54268,
+      "readme_snippet": "<div align=\"center\">\n\n  # v2.15 is out! 🥳 [Download Now ⬇️](https://github.com/upscayl/upscayl/releases/latest)\n\n<h3>Special thanks to our sponsors:</h3>\n<a href=\"https://www.warp.dev/upscayl\">\n   <div>\n   <img alt=\"Warp sponsorship\" width=\"500\" src=\"https://github.com/user-attachments/assets/7626b7c6-e673-45ee-ac9a-3392e643f54f\">\n   </div>\n   <b>Warp, the intelligent terminal for developers</b>\n   <div>\n      <sup>Use images as AI context in your terminal!</sup>\n   </div>\n</a>\n\n<a href=\"https://requestly.com/upscayl\">\n   <div>\n   <img alt=\"Requestly sponsorship\" width=\"500\" src=\"https://github.com/user-attachments/assets/24670320-997d-4d62-9bca-955c59fe883d\">\n   </div>\n   <b>Requestly - Free & Open-Source alternative to Postman</b>\n   <div>\n      <sup>All-in-one platform to Test, Mock and Intercept APIs.</sup>\n   </div>\n</a>\n\n#\n\n<a href=\"https://github.com/upscayl/upscayl/releases/latest\">\n  \n  ![Frame 111](https://github.com/upscayl/upscayl/assets/25067102/d1b4af3c-aade-4bc9-97d0-cf8"
+    },
+    {
+      "id": 1490892322,
+      "repo": "saeid-h/ketab-ocr-apps",
+      "url": "https://github.com/saeid-h/ketab-ocr-apps",
+      "description": "Persian OCR apps for Android, Windows, desktop Python, macOS and iOS, built on the Ketab OCR models — offline, on-device",
+      "language": "Swift",
+      "topics": [
+        "android",
+        "farsi",
+        "jetpack-compose",
+        "ketab-ocr",
+        "kotlin",
+        "ocr",
+        "offline",
+        "on-device-ml",
+        "onnxruntime",
+        "persian",
+        "rtl"
+      ],
+      "stars": 9,
+      "readme_snippet": "# Ketab OCR apps – Persian OCR on every device\n\n[![Android release](https://img.shields.io/github/v/release/saeid-h/ketab-ocr-apps?filter=android-*&label=android)](https://github.com/saeid-h/ketab-ocr-apps/releases?q=android)\n[![Android CI](https://github.com/saeid-h/ketab-ocr-apps/actions/workflows/android.yml/badge.svg)](https://github.com/saeid-h/ketab-ocr-apps/actions/workflows/android.yml)\n[![macOS release](https://img.shields.io/github/v/release/saeid-h/ketab-ocr-apps?filter=macos-*&label=macos)](https://github.com/saeid-h/ketab-ocr-apps/releases?q=macos)\n[![macOS CI](https://github.com/saeid-h/ketab-ocr-apps/actions/workflows/macos.yml/badge.svg)](https://github.com/saeid-h/ketab-ocr-apps/actions/workflows/macos.yml)\n[![iOS release](https://img.shields.io/github/v/release/saeid-h/ketab-ocr-apps?filter=ios-*&label=ios)](https://github.com/saeid-h/ketab-ocr-apps/releases?q=ios)\n[![iOS CI](https://github.com/saeid-h/ketab-ocr-apps/actions/workflows/ios.yml/badge.svg)](https://githu"
+    },
+    {
+      "id": 1438915075,
+      "repo": "DinonowDev/v2open",
+      "url": "https://github.com/DinonowDev/v2open",
+      "description": "Native macOS VPN/proxy client powered by sing-box and Xray. Manage share links, subscriptions, routing rules and DNS locally. Built with SwiftUI and a Rust core.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 27,
+      "readme_snippet": "# V2Open\n\nLocal VPN / proxy client for **macOS** and **Android**. Configs, routes, DNS items, and backups stay on your device unless you export them or turn on optional iCloud sync (Mac) or a cloud folder (Android).\n\nV2Open is **not** a VPN service. It does not sell bandwidth and does not operate the servers in your configs. It runs [sing-box](https://github.com/SagerNet/sing-box) or [Xray](https://github.com/XTLS/Xray-core) on your device and lets you manage a local catalog of share links, subscriptions, and routing rules. Both apps share the same Rust core, so configs, routing and backups work the same on both.\n\n<p align=\"center\">\n  <a href=\"https://github.com/DinonowDev/v2open/releases/latest\">\n    <img src=\"docs/screenshots/download-cta.png\" alt=\"Download V2Open for macOS and Android — latest release on GitHub\" width=\"640\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#macos\"><img src=\"https://img.shields.io/github/v/release/DinonowDev/v2open?label=macOS&style=for-the-badge&color=089"
     }
   ]
 }
