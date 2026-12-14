@@ -1121,6 +1121,91 @@
       "topics": [],
       "stars": 27,
       "readme_snippet": "# V2Open\n\nLocal VPN / proxy client for **macOS** and **Android**. Configs, routes, DNS items, and backups stay on your device unless you export them or turn on optional iCloud sync (Mac) or a cloud folder (Android).\n\nV2Open is **not** a VPN service. It does not sell bandwidth and does not operate the servers in your configs. It runs [sing-box](https://github.com/SagerNet/sing-box) or [Xray](https://github.com/XTLS/Xray-core) on your device and lets you manage a local catalog of share links, subscriptions, and routing rules. Both apps share the same Rust core, so configs, routing and backups work the same on both.\n\n<p align=\"center\">\n  <a href=\"https://github.com/DinonowDev/v2open/releases/latest\">\n    <img src=\"docs/screenshots/download-cta.png\" alt=\"Download V2Open for macOS and Android — latest release on GitHub\" width=\"640\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#macos\"><img src=\"https://img.shields.io/github/v/release/DinonowDev/v2open?label=macOS&style=for-the-badge&color=089"
+    },
+    {
+      "id": 1416044960,
+      "repo": "net-merge/net-merge",
+      "url": "https://github.com/net-merge/net-merge",
+      "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
+      "language": "Go",
+      "topics": [
+        "android",
+        "bandwidth-aggregation",
+        "downloader",
+        "golang",
+        "linux",
+        "load-balancing",
+        "macos",
+        "net-merge",
+        "networking",
+        "tethering",
+        "tun",
+        "wifi",
+        "windows",
+        "wintun"
+      ],
+      "stars": 4882,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/icon.png\" width=\"128\" alt=\"net-merge icon\">\n</p>\n\n<h1 align=\"center\">net-merge</h1>\n\n<p align=\"center\">\n  <strong>Use all your internet connections at the same time.</strong><br>\n  Combine Wi-Fi, Ethernet and phone hotspots, so downloads, games and browsers get the speed of every connection added up.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://net-merge.org\">Website</a> ·\n  <a href=\"https://github.com/net-merge/net-merge/releases/latest\">Download</a> ·\n  <a href=\"#android\">Android</a> ·\n  <a href=\"#install\">Install</a> ·\n  <a href=\"#add-a-second-connection\">Add a second connection</a> ·\n  <a href=\"#troubleshooting\">Troubleshooting</a> ·\n  <a href=\"docs/DEVELOPING.md\">How it works</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/net-merge/net-merge/actions/workflows/ci.yml\"><img src=\"https://github.com/net-merge/net-merge/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://github.com/net-merge/net-merge/releases\"><img src=\"h"
+    },
+    {
+      "id": 1349996760,
+      "repo": "SibtainOcn/Hazel",
+      "url": "https://github.com/SibtainOcn/Hazel",
+      "description": "Hazel 🍂✨ A modern, clean-interface Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.",
+      "language": "Kotlin",
+      "topics": [
+        "gallery-dl",
+        "gallery-dl-downloader",
+        "gallery-dl-gui",
+        "image-downloader",
+        "instagram-downloader",
+        "kotlin",
+        "material-design-3",
+        "material-ui",
+        "media-downloader",
+        "pinterest-downloader",
+        "seal-alternative",
+        "stories-downloader",
+        "video-downloader",
+        "x-downloader",
+        "youtube-downloader",
+        "youtube-music",
+        "yt-dlp",
+        "yt-dlp-android",
+        "ytdlp-gui"
+      ],
+      "stars": 283,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/new-banner.png\" alt=\"Hazel Banner\" width=\"100%\" />\n</p>\n\n<div align=\"center\">\n\n[![Android](https://img.shields.io/badge/Android-E8D6B6?style=for-the-badge&logo=android&logoColor=3DDC84)](https://github.com/SibtainOcn/Hazel/releases/latest)\n[![F-Droid](https://img.shields.io/badge/F--Droid-004242?style=for-the-badge&logo=fdroid&logoColor=1976D2)](https://f-droid.org/packages/com.hazel.android/)\n![Kotlin](https://img.shields.io/badge/Kotlin-A000C8?style=for-the-badge&logo=kotlin&logoColor=white)\n![Python](https://img.shields.io/badge/Python-0080FE?style=for-the-badge&logo=python&logoColor=white)\n[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1A1A1A?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)](https://developer.android.com/jetpack/compose)\n\n[![Stars](https://img.shields.io/github/stars/SibtainOcn/Hazel?style=flat-square&color=FFC107)](https://github.com/SibtainOcn/Hazel)\n![API](https://img.shields.io/badge/API-24%2B-b"
+    },
+    {
+      "id": 1197515131,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Not specified",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "stars": 140394,
+      "readme_snippet": "\n<a href=\"https://github.com/VoltAgent/voltagent\">\n     <img width=\"1500\"  alt=\"claude-skills\" src=\"https://cdn.voltagent.dev/awesome-repo/logo.json.svg\" />\n</a>\n\n\n<br/>\n<br/>\n\n<div align=\"center\">\n    <strong>Curated collection of DESIGN.md analysis by developer focused websites.</strong>\n    <br />\n    <br />\n\n</div>\n\n<div align=\"center\">\n\n[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-134-10b981?style=classic)\n[![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-design-md)\n[![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)\n[![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github."
+    },
+    {
+      "id": 1494633696,
+      "repo": "rezasmind/meridian",
+      "url": "https://github.com/rezasmind/meridian",
+      "description": "A Rust desktop app that follows your public IP to keep time zone and regional settings in sync across macOS, Windows and Linux.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 27,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/meridian-banner.png\" width=\"100%\" alt=\"Meridian — Your time zone follows your IP. For macOS, Windows, Linux and Android.\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/rezasmind/meridian/releases/latest\"><strong>Download Meridian</strong></a>\n  &nbsp; · &nbsp; <a href=\"#showcase\">Showcase</a>\n  &nbsp; · &nbsp; <a href=\"#how-it-works\">How it works</a>\n  &nbsp; · &nbsp; <a href=\"#android\">Android</a>\n  &nbsp; · &nbsp; <a href=\"#scope-and-privacy\">Privacy</a>\n  &nbsp; · &nbsp; <a href=\"#requirements-and-builds\">Build from source</a>\n</p>\n\n**One toggle. Everywhere.** Switch Meridian **ON** and it detects your VPN IP, moves your time zone and regional formats to match, and keeps your identity aligned across servers. Switch it **OFF** and Meridian restores your original settings cleanly back to normal.\n\n[Changes in 0.3.0](CHANGELOG.md) · Living 3D half-globe interface, one-toggle ON/OFF with automatic restore, and continuous background GPS + Ne"
     }
   ]
 }
