@@ -1206,6 +1206,84 @@
       "topics": [],
       "stars": 27,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/meridian-banner.png\" width=\"100%\" alt=\"Meridian — Your time zone follows your IP. For macOS, Windows, Linux and Android.\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/rezasmind/meridian/releases/latest\"><strong>Download Meridian</strong></a>\n  &nbsp; · &nbsp; <a href=\"#showcase\">Showcase</a>\n  &nbsp; · &nbsp; <a href=\"#how-it-works\">How it works</a>\n  &nbsp; · &nbsp; <a href=\"#android\">Android</a>\n  &nbsp; · &nbsp; <a href=\"#scope-and-privacy\">Privacy</a>\n  &nbsp; · &nbsp; <a href=\"#requirements-and-builds\">Build from source</a>\n</p>\n\n**One toggle. Everywhere.** Switch Meridian **ON** and it detects your VPN IP, moves your time zone and regional formats to match, and keeps your identity aligned across servers. Switch it **OFF** and Meridian restores your original settings cleanly back to normal.\n\n[Changes in 0.3.0](CHANGELOG.md) · Living 3D half-globe interface, one-toggle ON/OFF with automatic restore, and continuous background GPS + Ne"
+    },
+    {
+      "id": 1440718901,
+      "repo": "henrywizzrd/zyx",
+      "url": "https://github.com/henrywizzrd/zyx",
+      "description": "A customizable music player for iPhone and Android — vinyl player, live themes, Apple Music–style dock, offline downloads",
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "expo",
+        "ios",
+        "music-player",
+        "react-native",
+        "themes",
+        "vinyl"
+      ],
+      "stars": 82,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"assets/icon.png\" width=\"128\" alt=\"ZYX app icon\" />\n\n# ZYX\n\n**A music player for iPhone and Android that cares how your music looks as much as how it sounds.**\n\n[![Download](https://img.shields.io/github/v/release/henrywizzrd/zyx?label=Download&style=for-the-badge&color=8B5A2B)](https://github.com/henrywizzrd/zyx/releases/latest)\n[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/stmhyUDurQ)\n![Platforms](https://img.shields.io/badge/iOS%20%7C%20Android-1f1f1f?style=for-the-badge)\n[![License: MIT](https://img.shields.io/badge/License-MIT-3d3d3d?style=for-the-badge)](LICENSE)\n\n</div>\n\n<p align=\"center\">\n  <img src=\"docs/donate.png\" width=\"100%\" alt=\"Enjoying ZYX? Buy me a coffee: Vietcombank QR code for Vietnam, PayPal QR code for everywhere else\" />\n</p>\n<p align=\"center\">\n  <a href=\"https://paypal.me/Tysonneee\"><img src=\"https://img.shields.io/badge/Donate-PayPal-0070BA?s"
+    },
+    {
+      "id": 1195360525,
+      "repo": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "claude",
+        "copilot",
+        "cursor",
+        "elevenlabs",
+        "ffmpeg",
+        "flux",
+        "image-generation",
+        "open-source",
+        "openai",
+        "python",
+        "remotion",
+        "stable-diffusion",
+        "text-to-speech",
+        "text-to-video",
+        "video-generation",
+        "video-production"
+      ],
+      "stars": 88514,
+      "readme_snippet": "**English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md)\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/monty-dark.svg\">\n    <img src=\"assets/monty-light.svg\" alt=\"Monty the Clapper — the official mascot of OpenMontage\" width=\"200\">\n  </picture>\n</p>\n\n<p align=\"center\"><sub><em>Monty the Clapper — the official mascot of OpenMontage</em></sub></p>\n\n<h1 align=\"center\">OpenMontage</h1>\n\n<p align=\"center\"><strong>The first open-source, agentic video production system.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://openmontage.video\"><img src=\"https://img.shields.io/badge/Website-openmontage.video-d14a28?style=for-the-badge\" alt=\"openmontage.video\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://openmontage.video/#download\">Download Studio</a> &nbsp;·&nbsp;\n  <a href=\"#see-what-you-can-make-or-edit\">Examples</a> &nbsp;·&nbsp;\n  <a href=\"#quick-start\">Self Setup</a> &nbsp;·&nbsp;\n  <a href=\""
+    },
+    {
+      "id": 1350169781,
+      "repo": "deenojo/OpenMontage",
+      "url": "https://github.com/deenojo/OpenMontage",
+      "description": "Mirror of https://github.com/calesthio/OpenMontage",
+      "language": "Python",
+      "topics": [],
+      "stars": 21,
+      "readme_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/monty-dark.svg\">\n    <img src=\"assets/monty-light.svg\" alt=\"Monty the Clapper — the official mascot of OpenMontage\" width=\"200\">\n  </picture>\n</p>\n\n<p align=\"center\"><sub><em>Monty the Clapper — the official mascot of OpenMontage</em></sub></p>\n\n<h1 align=\"center\">OpenMontage</h1>\n\n<p align=\"center\"><strong>The first open-source, agentic video production system.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://openmontage.video\"><img src=\"https://img.shields.io/badge/Website-openmontage.video-d14a28?style=for-the-badge\" alt=\"openmontage.video\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#start-from-a-video-you-already-love\">Paste A Video</a> &nbsp;·&nbsp;\n  <a href=\"#quick-start\">Quick Start</a> &nbsp;·&nbsp;\n  <a href=\"#try-these-prompts\">Try These Prompts</a> &nbsp;·&nbsp;\n  <a href=\"#pipelines\">Pipelines</a> &nbsp;·&nbsp;\n  <a href=\"#how-it-works\">How It Works</a> &nbsp;·&nbsp;\n  <a href=\""
+    },
+    {
+      "id": 1496045667,
+      "repo": "HamzehGhoreyshi/iran-glass-folder",
+      "url": "https://github.com/HamzehGhoreyshi/iran-glass-folder",
+      "description": "A frosted glass folder of Iran photos: hover and they fan open, click one to see it full size. Built with AI.",
+      "language": "HTML",
+      "topics": [],
+      "stars": 5,
+      "readme_snippet": "# Iran Glass Folder\n\nA frosted glass folder holding six photos of Iran. Hover and the photos rise out of the folder and fan open. Move across them and each one lifts while its neighbours make room. Click a photo to open it full size.\n\n**Live:** https://iran-glass-folder.vercel.app\n\n<a href=\"https://iran-glass-folder.vercel.app\"><img src=\"docs/demo.gif\" alt=\"A glass folder with the Iran flag colours: on hover six photos of Iran fan out, the cursor sweeps across them, opens the Nasir al-Mulk Mosque photo and closes it again\" width=\"100%\"></a>\n\nhttps://github.com/HamzehGhoreyshi/iran-glass-folder/raw/main/docs/demo.mp4\n\n▶️ Full-quality video (1920×1080, 60 fps): [docs/demo.mp4](docs/demo.mp4)\n\n## Inside\n\n- **One file, no build:** [index.html](index.html) is plain HTML, CSS and JavaScript.\n- **Springs, not timelines:** every card value (position, angle, scale) chases its target with a small spring, so hovering in and out mid-move always stays smooth.\n- **Rise, then spread:** on open, the u"
+    },
+    {
+      "id": 1495974059,
+      "repo": "FossilizedProgrammer/openhttpcustom",
+      "url": "https://github.com/FossilizedProgrammer/openhttpcustom",
+      "description": "Open HTTP Connect for Android (.hc decoder) with plain .ovpn support, Xray and built-in OpenVPN engine",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 3,
+      "readme_snippet": "# Open HTTP Connect\n\n**HTTP Custom (.hc) config opener for Android** — decrypts modern HTTP Custom configs on-device and exports Xray / OpenVPN.\n\n> 🌐 Languages: [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md) · [中文](README.zh.md) · [Español](README.es.md)\n> **Default language: English.**\n\n## What it does\n\n- Opens `.hc` files (modern containers — schemes **n11 / n15 / n19**) and decrypts them **on your phone**.\n- Shows decoded profiles as cards: protocol (VLESS / OpenVPN …), server host:port, transport/security, country flag.\n- Tap a card to expand it and get the export for that profile:\n  - **V2Ray/VLESS** → ready-to-use **Xray JSON** (SOCKS on `127.0.0.1:10808`) and a **VLESS link**.\n  - **OpenVPN** → a ready-to-use **`.ovpn`** file.\n  - Plus copy / share buttons and the full decoded JSON.\n- Open files from the in-app picker, or directly from a file manager / Messenger via *Open with* (VIEW/SEND intents).\n\n> **Connect directly from the app:** VLESS profiles conn"
     }
   ]
 }
