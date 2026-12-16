@@ -1284,6 +1284,32 @@
       "topics": [],
       "stars": 3,
       "readme_snippet": "# Open HTTP Connect\n\n**HTTP Custom (.hc) config opener for Android** — decrypts modern HTTP Custom configs on-device and exports Xray / OpenVPN.\n\n> 🌐 Languages: [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md) · [中文](README.zh.md) · [Español](README.es.md)\n> **Default language: English.**\n\n## What it does\n\n- Opens `.hc` files (modern containers — schemes **n11 / n15 / n19**) and decrypts them **on your phone**.\n- Shows decoded profiles as cards: protocol (VLESS / OpenVPN …), server host:port, transport/security, country flag.\n- Tap a card to expand it and get the export for that profile:\n  - **V2Ray/VLESS** → ready-to-use **Xray JSON** (SOCKS on `127.0.0.1:10808`) and a **VLESS link**.\n  - **OpenVPN** → a ready-to-use **`.ovpn`** file.\n  - Plus copy / share buttons and the full decoded JSON.\n- Open files from the in-app picker, or directly from a file manager / Messenger via *Open with* (VIEW/SEND intents).\n\n> **Connect directly from the app:** VLESS profiles conn"
+    },
+    {
+      "id": 1484687498,
+      "repo": "PouryaFA81/Dewtype",
+      "url": "https://github.com/PouryaFA81/Dewtype",
+      "description": "Open-source Android dictation with on-device speech-to-text in 23 languages, or your own server. GPL-3.0.",
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "android",
+        "dictation",
+        "gpl3",
+        "jetpack-compose",
+        "kotlin",
+        "offline",
+        "on-device",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "speech-to-text",
+        "transcription",
+        "voice-typing",
+        "whisper"
+      ],
+      "stars": 15,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/images/icon.png\" width=\"96\" height=\"96\" alt=\"Dewtype icon\">\n</p>\n\n<h1 align=\"center\">Dewtype</h1>\n\n<p align=\"center\"><strong>Dictate anywhere. On your phone, in your words.</strong></p>\n\n<p align=\"center\">\n  Tap a floating droplet, speak, and the text appears in whatever app you are typing in.<br>\n  Speech is recognised <strong>on your phone</strong> with a language pack you download once.<br>\n  Using a speech-to-text server you run is optional. There is no cloud STT.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/PouryaFA81/Dewtype/actions/workflows/android.yml\"><img src=\"https://github.com/PouryaFA81/Dewtype/actions/workflows/android.yml/badge.svg\" alt=\"Android CI\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPL--3.0--or--later-2FA791.svg\" alt=\"License: GPL-3.0-or-later\"></a>\n  <a href=\"https://github.com/PouryaFA81/Dewtype/releases/latest\"><img src=\"https://img.shields.io/github/v/release/PouryaFA81/Dewtype?colo"
     }
   ]
 }
