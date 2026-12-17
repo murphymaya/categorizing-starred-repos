@@ -1310,6 +1310,49 @@
       ],
       "stars": 15,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/images/icon.png\" width=\"96\" height=\"96\" alt=\"Dewtype icon\">\n</p>\n\n<h1 align=\"center\">Dewtype</h1>\n\n<p align=\"center\"><strong>Dictate anywhere. On your phone, in your words.</strong></p>\n\n<p align=\"center\">\n  Tap a floating droplet, speak, and the text appears in whatever app you are typing in.<br>\n  Speech is recognised <strong>on your phone</strong> with a language pack you download once.<br>\n  Using a speech-to-text server you run is optional. There is no cloud STT.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/PouryaFA81/Dewtype/actions/workflows/android.yml\"><img src=\"https://github.com/PouryaFA81/Dewtype/actions/workflows/android.yml/badge.svg\" alt=\"Android CI\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPL--3.0--or--later-2FA791.svg\" alt=\"License: GPL-3.0-or-later\"></a>\n  <a href=\"https://github.com/PouryaFA81/Dewtype/releases/latest\"><img src=\"https://img.shields.io/github/v/release/PouryaFA81/Dewtype?colo"
+    },
+    {
+      "id": 1489465102,
+      "repo": "Prot0nX/unsloth-rtl",
+      "url": "https://github.com/Prot0nX/unsloth-rtl",
+      "description": "فارسی ساز هوشمند Unsloth ",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 3,
+      "readme_snippet": "# Unsloth RTL\n\n[نسخه فارسی (README.fa.md)](README.fa.md)\n\nUnsloth RTL adds automatic Persian and Arabic RTL layout, Persian typography (`Vazirmatn` by default), optional UI translation, and a local management GUI to Unsloth Studio on Windows. All files stay outside Unsloth's own installation directory so updates do not remove it.\n\n## How v2 survives Unsloth updates\n\nVersion 2 does not edit files inside Unsloth Studio or `frontend/dist`, and it does not replace shortcuts with `.vbs` wrappers:\n\n1. Per-app WebView2 registry policy: the installer writes `--remote-debugging-port=19229 --remote-allow-origins=*` for `unsloth-studio.exe` under `HKCU\\Software\\Policies\\Microsoft\\Edge\\WebView2\\AdditionalBrowserArguments`. Because this lives in the current user's registry, WebView2 keeps CDP enabled whether Unsloth starts from a shortcut, a pinned taskbar icon, or its own updater. No administrator rights are needed.\n2. External runtime and background daemon: runtime files are staged in `%LOCALAPPD"
+    },
+    {
+      "id": 1496207739,
+      "repo": "ashkanRmk/reel-factory",
+      "url": "https://github.com/ashkanRmk/reel-factory",
+      "description": "🎬 Turn one long Persian talking-head video into up to 10 polished Instagram Reels, made by a team of AI agents you supervise (Claude Code / Codex).",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "ffmpeg",
+        "instagram-reels",
+        "multi-agent",
+        "persian",
+        "rtl",
+        "short-form-video",
+        "subtitles",
+        "video-editing",
+        "whisper"
+      ],
+      "stars": 22,
+      "readme_snippet": "# Reel Factory\n\n**Turn one long Persian talking-head video into up to ten finished, ready-to-post Instagram Reels, made by a team of\nAI agents you supervise.**\n\nYou give it a 30–60 minute landscape recording, such as a talk, a podcast or a lesson. Reel Factory reads the whole\ntranscript and finds the strongest stories. It composes each reel from several moments of the video, designs its\nvisuals, renders it and checks the result. You approve every step that matters. It never publishes anything; you get\nfiles.\n\nIt runs inside [Claude Code](https://claude.com/claude-code) or [OpenAI Codex](https://developers.openai.com/codex), on\nyour own Mac.\n\n> **Who is this for?** Persian-speaking creators and editors comfortable with a terminal and an AI coding agent. The\n> typography, subtitles and copywriting are built for Persian (right-to-left, mixed with English terms). Other\n> languages are not supported yet.\n\n---\n\n## What you get\n\nFor every approved reel, in `projects/<name>/deliverables/<reel>"
+    },
+    {
+      "id": 1499534620,
+      "repo": "076one/076one-tv",
+      "url": "https://github.com/076one/076one-tv",
+      "description": "076one TV - Android TV VPN (Firefox mode only)",
+      "language": "Java",
+      "topics": [],
+      "stars": 3,
+      "readme_snippet": "# 076one TV\n\nAndroid TV VPN app (package `com.o76one.tv`) with **Firefox mode only**: sign in with your own Firefox account, pick a server and connect with the remote. No config links needed.\n\n- Android 5.0+ (minSdk 21), arm64-v8a and armeabi-v7a (most TVs are armeabi-v7a)\n- Leanback launcher + banner, D-pad friendly 10-foot UI\n- Languages: Persian (RTL), English and Simplified Chinese (简体中文), switchable in Settings\n- Transport: auto / HTTP/3 / HTTP/2, server picker, live speed and monthly quota\n- Auto reconnect with backoff (2/5/10/20/30 s); the password is never stored, only the account tokens\n- In-app updater (Settings → About → Check for updates, plus an optional quiet check at start, at most once a day): reads the latest GitHub release, downloads the APK for the TV's ABI (through the tunnel when connected, else direct), checks its SHA-256 and that it is signed with the same certificate, then opens the system installer\n\n## Download\nSee [Releases](../../releases): `076one-TV-vX-arme"
     }
   ]
 }
