@@ -1353,6 +1353,45 @@
       "topics": [],
       "stars": 3,
       "readme_snippet": "# 076one TV\n\nAndroid TV VPN app (package `com.o76one.tv`) with **Firefox mode only**: sign in with your own Firefox account, pick a server and connect with the remote. No config links needed.\n\n- Android 5.0+ (minSdk 21), arm64-v8a and armeabi-v7a (most TVs are armeabi-v7a)\n- Leanback launcher + banner, D-pad friendly 10-foot UI\n- Languages: Persian (RTL), English and Simplified Chinese (简体中文), switchable in Settings\n- Transport: auto / HTTP/3 / HTTP/2, server picker, live speed and monthly quota\n- Auto reconnect with backoff (2/5/10/20/30 s); the password is never stored, only the account tokens\n- In-app updater (Settings → About → Check for updates, plus an optional quiet check at start, at most once a day): reads the latest GitHub release, downloads the APK for the TV's ABI (through the tunnel when connected, else direct), checks its SHA-256 and that it is signed with the same certificate, then opens the system installer\n\n## Download\nSee [Releases](../../releases): `076one-TV-vX-arme"
+    },
+    {
+      "id": 1233405690,
+      "repo": "XTUFE/YouTube-Premium-XTUFE",
+      "url": "https://github.com/XTUFE/YouTube-Premium-XTUFE",
+      "description": "A powerful Chrome extension that blocks ads, skips sponsors, and adds extra features to YouTube — for free.",
+      "language": "Not specified",
+      "topics": [],
+      "stars": 3,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"logo-512.png\" alt=\"YouTube XTUFE logo\" width=\"112\" />\n\n# YouTube XTUFE\n\n**The most powerful free YouTube enhancer.**\nBlocks ads at the source, skips sponsors, downloads videos, and adds features YouTube should have built in.\n\n[![Support XTUFE on Patreon](https://img.shields.io/badge/Support%20on-Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/XTUFE?utm_campaign=creatorshare_creator)\n\n![Version](https://img.shields.io/badge/version-3.0.0-ff1744?style=flat-square)\n![Chrome](https://img.shields.io/badge/Chrome%20%2F%20Edge%20%2F%20Brave-111%2B-4285F4?style=flat-square&logo=googlechrome&logoColor=white)\n![Firefox](https://img.shields.io/badge/Firefox-128%2B-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)\n![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)\n\n</div>\n\n> [!TIP]\n> **Enjoying XTUFE?** It's free and always will be. If it saves you time, consider\n> [supporting developme"
+    },
+    {
+      "id": 511987144,
+      "repo": "imputnet/cobalt",
+      "url": "https://github.com/imputnet/cobalt",
+      "description": "best way to save what you love",
+      "language": "Svelte",
+      "topics": [
+        "collaboration",
+        "downloader",
+        "instagram",
+        "javascript",
+        "music",
+        "reddit",
+        "social-media",
+        "soundcloud",
+        "svelte",
+        "tiktok",
+        "twitter",
+        "typescript",
+        "video",
+        "vimeo",
+        "vk",
+        "webapp",
+        "youtube",
+        "youtube-downloader"
+      ],
+      "stars": 48027,
+      "readme_snippet": "<div align=\"center\">\n    <br/>\n    <p>\n        <img src=\"web/static/favicon.png\" title=\"cobalt\" alt=\"cobalt logo\" width=\"100\" />\n    </p>\n    <p>\n        best way to save what you love\n        <br/>\n        <a href=\"https://cobalt.tools\">\n            cobalt.tools\n        </a>\n    </p>\n    <p>\n        <a href=\"https://discord.gg/pQPt8HBUPu\">\n            💬 community discord server\n        </a>\n        <br/>\n        <a href=\"https://x.com/justusecobalt\">\n            🐦 twitter\n        </a>\n        <a href=\"https://bsky.app/profile/cobalt.tools\">\n            🦋 bluesky\n        </a>\n    </p>\n    <br/>\n</div>\n\ncobalt is a media downloader that doesn't piss you off. it's friendly, efficient, and doesn't have ads, trackers, paywalls or other nonsense.\n\npaste the link, get the file, move on. that simple, just how it should be.\n\n### cobalt monorepo\nthis monorepo includes source code for api, frontend, and related packages:\n- [api tree & readme](/api/)\n- [web tree & readme](/web/)\n- [packages tree]"
     }
   ]
 }
