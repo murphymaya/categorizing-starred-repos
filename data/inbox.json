@@ -1392,6 +1392,37 @@
       ],
       "stars": 48027,
       "readme_snippet": "<div align=\"center\">\n    <br/>\n    <p>\n        <img src=\"web/static/favicon.png\" title=\"cobalt\" alt=\"cobalt logo\" width=\"100\" />\n    </p>\n    <p>\n        best way to save what you love\n        <br/>\n        <a href=\"https://cobalt.tools\">\n            cobalt.tools\n        </a>\n    </p>\n    <p>\n        <a href=\"https://discord.gg/pQPt8HBUPu\">\n            💬 community discord server\n        </a>\n        <br/>\n        <a href=\"https://x.com/justusecobalt\">\n            🐦 twitter\n        </a>\n        <a href=\"https://bsky.app/profile/cobalt.tools\">\n            🦋 bluesky\n        </a>\n    </p>\n    <br/>\n</div>\n\ncobalt is a media downloader that doesn't piss you off. it's friendly, efficient, and doesn't have ads, trackers, paywalls or other nonsense.\n\npaste the link, get the file, move on. that simple, just how it should be.\n\n### cobalt monorepo\nthis monorepo includes source code for api, frontend, and related packages:\n- [api tree & readme](/api/)\n- [web tree & readme](/web/)\n- [packages tree]"
+    },
+    {
+      "id": 1501047223,
+      "repo": "arshiajacki/NavaGet",
+      "url": "https://github.com/arshiajacki/NavaGet",
+      "description": "Download videos right from the page: a button on YouTube, Instagram, TikTok and more. Pick the quality, audio track and subtitles. Chrome, Firefox · Windows, macOS, Linux.",
+      "language": "JavaScript",
+      "topics": [
+        "browser-extension",
+        "chrome-extension",
+        "deno",
+        "ffmpeg",
+        "firefox-addon",
+        "instagram-downloader",
+        "persian",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "stars": 2,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/images/banner.png\" alt=\"NavaGet: download videos right from the page\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/arshiajacki/NavaGet/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/arshiajacki/NavaGet?label=release&color=d6336c\"></a>\n  <img alt=\"Chrome and Firefox\" src=\"https://img.shields.io/badge/browsers-Chrome%20%C2%B7%20Firefox-5c7cfa\">\n  <img alt=\"Windows, macOS and Linux\" src=\"https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-20c997\">\n  <a href=\"LICENSE\"><img alt=\"MIT license\" src=\"https://img.shields.io/badge/license-MIT-868e96\"></a>\n</p>\n\n<p align=\"center\">\n  <b>English</b> · <a href=\"README.fa.md\">فارسی</a>\n</p>\n\nNavaGet puts a **Download** button on the video you are watching. Click it, pick a quality, and the file is saved to your computer: no copying links, no converter websites, no ads.\n\nUnder the hood it is a browser extension talking to a small h"
+    },
+    {
+      "id": 1499764139,
+      "repo": "EbrahimHamidiDev/Q-DownloadManager",
+      "url": "https://github.com/EbrahimHamidiDev/Q-DownloadManager",
+      "description": "Q Download Manager",
+      "language": "C#",
+      "topics": [],
+      "stars": 8,
+      "readme_snippet": "\n<p align=\"center\">\n  <img src=\"src/QDM/Assets/qdm256.png\" width=\"112\" alt=\"QDM Logo\">\n</p>\n\n<h1 align=\"center\">🚀 QDM — Q Download Manager</h1>\n\n<p align=\"center\">\n  <strong>A fast, powerful, and modern download manager for Windows.</strong>\n  <br>\n  Designed for speed, reliability, and a smooth downloading experience.\n  <br><br>\n  🤖 <strong>Developed with the assistance of AI tools.</strong>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.md\">🇬🇧 English</a> |\n  <a href=\"README.fa.md\">🇮🇷 فارسی</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge&color=2563EB&label=Latest%20Release\" alt=\"Latest Release\">\n  <img src=\"https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge\" alt=\"Windows\">\n  <img src=\"https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge\" alt=\".NET 8\">\n  <img src=\"https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge\" alt=\"MIT License\">\n</p>\n\n<p align=\"center\">\n "
     }
   ]
 }
