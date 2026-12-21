@@ -1423,6 +1423,38 @@
       "topics": [],
       "stars": 8,
       "readme_snippet": "\n<p align=\"center\">\n  <img src=\"src/QDM/Assets/qdm256.png\" width=\"112\" alt=\"QDM Logo\">\n</p>\n\n<h1 align=\"center\">🚀 QDM — Q Download Manager</h1>\n\n<p align=\"center\">\n  <strong>A fast, powerful, and modern download manager for Windows.</strong>\n  <br>\n  Designed for speed, reliability, and a smooth downloading experience.\n  <br><br>\n  🤖 <strong>Developed with the assistance of AI tools.</strong>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.md\">🇬🇧 English</a> |\n  <a href=\"README.fa.md\">🇮🇷 فارسی</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge&color=2563EB&label=Latest%20Release\" alt=\"Latest Release\">\n  <img src=\"https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge\" alt=\"Windows\">\n  <img src=\"https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge\" alt=\".NET 8\">\n  <img src=\"https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge\" alt=\"MIT License\">\n</p>\n\n<p align=\"center\">\n "
+    },
+    {
+      "id": 1503744937,
+      "repo": "nabeghe/long-screenshot-desktop",
+      "url": "https://github.com/nabeghe/long-screenshot-desktop",
+      "description": "Fast, lightweight Rust desktop utility for real-time scrolling screen capture and seamless vertical image stitching",
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "egui",
+        "image-stitching",
+        "linux",
+        "long-screenshot",
+        "rust",
+        "screen-capture",
+        "screenshot",
+        "scrolling-screenshot",
+        "windows",
+        "x11"
+      ],
+      "stars": 10,
+      "readme_snippet": "# LongScreenshot\n\nA fast, compact desktop utility that captures a selected screen region and stitches scrolling content into a single seamless vertical image in real time.\n\n## Demo\n\nhttps://github.com/user-attachments/assets/5c7fc2b5-b393-40dd-8887-23030b2aa700\n\n## Highlights\n\n- **Control Hub & System Integration**: Built-in launcher menu with **Capture**, **Settings** (custom global hotkey recorder, configurable screenshots folder, auto-save toggle, tolerance), **Install / Uninstall** (Start Menu shortcut on Windows, `.desktop` entry on Linux), and **About & Support**.\n- **Bidirectional Continuous Stitching**: Scroll down, scroll back up, flick rapidly, or jump with Page Down. Incoming frames are aligned in real time using FFT-based vertical gradient cross-correlation and cell-level pixel verification.\n- **Sticky Header & Footer Isolation**: Fixed navigation bars, chat input boxes, and floating banners along the top or bottom edges are detected automatically, excluded from alignment m"
+    },
+    {
+      "id": 1335882954,
+      "repo": "behdanisohrab/kairo",
+      "url": "https://github.com/behdanisohrab/kairo",
+      "description": "Kairo is a self-contained implementation of the split-routing gateway described by bepass-org/smartSNI. It bundles a DNS server with a policy engine and an SNI router into one binary.",
+      "language": "Go",
+      "topics": [],
+      "stars": 49,
+      "readme_snippet": "# Kairo\n\nKairo is a self-contained implementation of the split-routing gateway described\nby [bepass-org/smartSNI](https://github.com/bepass-org/smartSNI). It bundles a\nDNS server with a policy engine and an SNI router into one binary. A client\nwhose IP address is allowlisted receives the VPS IP as the answer for any\nrestricted domain, so its connection lands on the SNI router, which forwards it\nto the real destination while the TLS session stays end-to-end encrypted. Every\nother domain resolves normally and never touches the VPS.\n\n- Plain DNS on port 53, plus DNS over HTTPS and DNS over TLS, with IPv6\n  (AAAA) support, EDNS0, upstream racing and a serve-stale DNS cache.\n- An SNI router on port 443 that transparently proxies allowlisted clients,\n  with optional TLS ClientHello fragmentation and SSRF-safe upstream dialing.\n- Per-user allowlists with CIDR ranges, IP limits, rate limits and byte-level\n  data quotas enforced at the tunnel.\n- A key-authenticated API and web panel for users, "
     }
   ]
 }
