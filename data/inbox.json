@@ -1455,6 +1455,153 @@
       "topics": [],
       "stars": 49,
       "readme_snippet": "# Kairo\n\nKairo is a self-contained implementation of the split-routing gateway described\nby [bepass-org/smartSNI](https://github.com/bepass-org/smartSNI). It bundles a\nDNS server with a policy engine and an SNI router into one binary. A client\nwhose IP address is allowlisted receives the VPS IP as the answer for any\nrestricted domain, so its connection lands on the SNI router, which forwards it\nto the real destination while the TLS session stays end-to-end encrypted. Every\nother domain resolves normally and never touches the VPS.\n\n- Plain DNS on port 53, plus DNS over HTTPS and DNS over TLS, with IPv6\n  (AAAA) support, EDNS0, upstream racing and a serve-stale DNS cache.\n- An SNI router on port 443 that transparently proxies allowlisted clients,\n  with optional TLS ClientHello fragmentation and SSRF-safe upstream dialing.\n- Per-user allowlists with CIDR ranges, IP limits, rate limits and byte-level\n  data quotas enforced at the tunnel.\n- A key-authenticated API and web panel for users, "
+    },
+    {
+      "id": 1505029430,
+      "repo": "Lockedindev0/ravan",
+      "url": "https://github.com/Lockedindev0/ravan",
+      "description": "Persian voiceover sounds robotic when the text is written for eyes not ears Ravan rewrites it the way people actually speak",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 25,
+      "readme_snippet": "**English** | [فارسی](README.fa.md)\n\n# Ravan\n\nPersian voiceover sounds robotic when the text is written for eyes, not ears. Ravan rewrites it the way people actually speak.\n\nRavan is an installable AI agent skill (`SKILL.md`) that prepares Persian (Farsi) narration before it goes into any voice, TTS, or video tool.\n\n## Install\n\nInstall directly from GitHub:\n\n```bash\nnpx skills add Lockedindev0/ravan\n```\n\nOr copy [SKILL.md](SKILL.md) manually into your agent's skills folder or system instructions.\n\n## How to use\n\nOnce installed, ask your AI agent to rewrite any Persian text for voiceover and name the mode you want (`casual`, `pro`, or `conversational`):\n\n```text\nRewrite this Persian script using Ravan in casual mode for a short video.\n```\n\n## Before / After\n\n**Before (written for eyes):**\n> در تاریخ 1405/09/29 هزینه API در ChatGPT برای طراحی UI/UX حدود 15% (معادل $50) کاهش یافت و در این دور جدید، ملک دستور داد زمین‌های کشت آباد شوند!\n\n**After (written for ears):**\n> در بیست و نهم آذرِ ه"
+    },
+    {
+      "id": 1491316596,
+      "repo": "FossilizedProgrammer/anar-vpn-android",
+      "url": "https://github.com/FossilizedProgrammer/anar-vpn-android",
+      "description": "Anar VPN for Android — Compose client with bundled engine libraries",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 8,
+      "readme_snippet": ""
+    },
+    {
+      "id": 1396072736,
+      "repo": "sudiptacmd/homedroid",
+      "url": "https://github.com/sudiptacmd/homedroid",
+      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-server",
+        "cloudflare-tunnel",
+        "home-server",
+        "homelab",
+        "immich",
+        "jellyfin",
+        "llama-cpp",
+        "nas",
+        "no-root",
+        "self-hosted",
+        "tailscale"
+      ],
+      "stars": 4443,
+      "readme_snippet": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/homedroid-logo-dark.svg\">\n    <img src=\"docs/logo/homedroid-logo-light.svg\" alt=\"Homedroid: turn an old Android phone into a home server\" width=\"520\">\n  </picture>\n</p>\n\n# Homedroid: turn an old Android phone into a home server\n\n[![Release](https://img.shields.io/github/v/release/sudiptacmd/homedroid?include_prereleases&label=release&color=2ea043)](https://github.com/sudiptacmd/homedroid/releases)\n[![Build](https://img.shields.io/github/actions/workflow/status/sudiptacmd/homedroid/build.yml?branch=main)](https://github.com/sudiptacmd/homedroid/actions/workflows/build.yml)\n[![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-3ddc84)](LICENSE)\n![Android 8+](https://img.shields.io/badge/Android-8%2B-3ddc84)\n![No root](https://img.shields.io/badge/root-not%20needed-00e5ff)\n\n**[English](README.md) | [العربية](README.ar.md) | [繁體中文（台灣）](README.zh-TW.md)**\n\n**[Website](https://homedroid.selt"
+    },
+    {
+      "id": 1484241085,
+      "repo": "Zurvan-Core/Zurvan",
+      "url": "https://github.com/Zurvan-Core/Zurvan",
+      "description": "Ultra-Fast Cross-Platform Proxy Core in Rust",
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "proxy",
+        "proxy-core",
+        "rust",
+        "rust-lang"
+      ],
+      "stars": 23,
+      "readme_snippet": "# Zurvan\n\n<p align=\"center\">\n  <img src=\"logo/png/3d/color/transparent/zurvan-mark-512.png\" width=\"168\" alt=\"Zurvan logo\">\n</p>\n\n<p align=\"center\">\n  Clean-slate, memory-safe, cross-platform universal proxy core in Rust for Linux, Windows, macOS, and Android — with post-quantum TLS, REALITY, XHTTP, Hysteria 2, TUIC v5, and zero-copy routing.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/ZethRise/Zurvan\"><img src=\"https://img.shields.io/badge/version-v0.1.0-e17055?style=for-the-badge&logo=rust\" alt=\"Version v0.1.0\"></a>\n  <a href=\"#cross-platform-support\"><img src=\"https://img.shields.io/badge/platforms-Linux%20%7C%20Windows%20%7C%20macOS%20%7C%20Android-2d3436?style=for-the-badge\" alt=\"Supported Platforms: Linux, Windows, macOS, Android\"></a>\n  <a href=\"https://github.com/ZethRise/Zurvan/releases\"><img src=\"https://img.shields.io/github/downloads/ZethRise/Zurvan/total?style=for-the-badge&color=00b894\" alt=\"Downloads\"></a>\n  <a href=\"https://github.com/ZethRise/Zurvan/stargazer"
+    },
+    {
+      "id": 1490162635,
+      "repo": "kanashi13/hafez-yalda",
+      "url": "https://github.com/kanashi13/hafez-yalda",
+      "description": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 7,
+      "readme_snippet": "# 🍉 فال حافظ شب یلدا\n.\n\n![پیش‌نمایش](docs/preview.jpg)\n\n## امکانات\n- هر ۴۹۵ غزل با تعبیر و صدای خوانش (صدا آنلاین پخش می‌شود)\n- فال تصادفی بدون تکرار پشت‌سرهم، یا انتخاب غزل با شماره\n- کارت استوری ۱۰۸۰×۱۹۲۰، کپی شعر، لینک مستقیم هر غزل\n-  شمارش معکوس تا ۳۰ آذر\n- PWA: بعد از اولین بازدید بدون اینترنت باز می‌شود\n- راست‌به‌چپ، قابل استفاده با صفحه‌کلید، احترام به «کاهش حرکت»\n- بدون فریم‌ورک، بدون ردیاب، بدون سرور\n\n\n## اجرای محلی\n```bash\npython3 -m http.server 8000 -d site\n```\n## تست\n```bash\nnode --test tests/core.test.mjs\npython3 -m unittest discover -s tests\n```\n\n## ساختار\n| مسیر | کار |\n|---|---|\n| `site/index.html`, `site/styles.css` | صفحه و تم |\n| `site/js/core.js` | منطق فال، تاریخ، متن اشتراک |\n| `site/js/app.js` | رابط کاربری |\n| `site/js/story.js` | کارت استوری |\n| `site/sw.js` | کش آفلاین |\n| `site/data/hafez.json` | ۴۹۵ غزل و تعبیر |\n| `scripts/build_data.py` | بازسازی و اعتبارسنجی دیتا |\n| `scripts/fetch_audio.sh` | دریافت و فشرده‌سازی صدا |\n| `.github/workflows/deploy.yml` | "
+    },
+    {
+      "id": 1338868816,
+      "repo": "ParsaBordbar/Daftar",
+      "url": "https://github.com/ParsaBordbar/Daftar",
+      "description": "Daftar is a free Persian poetry design tool powered by Ganjoor API, open-source fonts, and a clean, simple interface. Create beautiful poem layouts for your posts and stories in seconds.",
+      "language": "TypeScript",
+      "topics": [
+        "book",
+        "books",
+        "daftar",
+        "editor",
+        "eranshahr",
+        "ganjoor",
+        "iran",
+        "iranian",
+        "nardoon",
+        "persian",
+        "persian-language",
+        "poetry",
+        "social-media"
+      ],
+      "stars": 54,
+      "readme_snippet": "<div align=\"center\">\n\n# دفتر · Daftar\n\n**A Persian poem page maker that runs entirely in your browser.**\n\n[**▶ Open the app**](https://daftare-man.ir/) · [Report a bug](https://github.com/ParsaBordbar/Daftar/issues) · [فارسی](FA-README.md)\n\n[![Deploy](https://github.com/ParsaBordbar/Daftar/actions/workflows/deploy.yml/badge.svg)](https://github.com/ParsaBordbar/Daftar/actions/workflows/deploy.yml)\n[![License: GPL-3.0-only](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)\n[![React 19](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)](https://react.dev)\n[![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)\n[![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev)\n[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)\n[![No backend](https://img.shields.io/badge/backend-no"
+    },
+    {
+      "id": 1460551011,
+      "repo": "deepcodecreate/lumenstore",
+      "url": "https://github.com/deepcodecreate/lumenstore",
+      "description": "Find, install and update open-source Android apps straight from their source",
+      "language": "Java",
+      "topics": [
+        "android",
+        "apk",
+        "app-store",
+        "fdroid",
+        "github",
+        "material-design",
+        "material3",
+        "open-source"
+      ],
+      "stars": 26,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\".github/assets/icon.png\" width=\"128\" alt=\"Lumen Store icon\">\n\n# Lumen Store\n\n**Find, install and update open-source Android apps straight from their source.**\n\n[![Build](https://github.com/deepcodecreate/lumenstore/actions/workflows/build.yml/badge.svg)](https://github.com/deepcodecreate/lumenstore/actions/workflows/build.yml)\n[![Release](https://img.shields.io/github/v/release/deepcodecreate/lumenstore?include_prereleases&label=release)](https://github.com/deepcodecreate/lumenstore/releases)\n[![Downloads](https://img.shields.io/github/downloads/deepcodecreate/lumenstore/total)](https://github.com/deepcodecreate/lumenstore/releases)\n[![CodeQL](https://github.com/deepcodecreate/lumenstore/actions/workflows/codeql.yml/badge.svg)](https://github.com/deepcodecreate/lumenstore/actions/workflows/codeql.yml)\n[![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)\n[![Stars](https://img.shields.io/github/stars/deepcodecreate/lumenstore?style=fla"
+    },
+    {
+      "id": 1460234263,
+      "repo": "Daronely/metora-tempmail",
+      "url": "https://github.com/Daronely/metora-tempmail",
+      "description": "Self-hosted temporary inboxes with attachments, scheduled delivery and three interface languages. PHP, MySQL and IMAP.",
+      "language": "HTML",
+      "topics": [
+        "cpanel",
+        "email",
+        "free",
+        "hosting",
+        "imap",
+        "mail",
+        "metora",
+        "mysql",
+        "persian",
+        "php",
+        "self-hosted",
+        "tempmail",
+        "ui",
+        "ux"
+      ],
+      "stars": 61,
+      "readme_snippet": "<h1 align=\"center\">Metora TempMail</h1>\n\n<p align=\"center\">A self-hosted temporary mailbox for sending, receiving and scheduling email.<br />English, فارسی and Русский · PHP and MySQL · cPanel deployment</p>\n\n<p align=\"center\"><a href=\"https://temp.metora.ir/\">Open Metora</a> &nbsp; · &nbsp; <a href=\"#installation\">Install</a> &nbsp; · &nbsp; <a href=\"#architecture\">Architecture</a> &nbsp; · &nbsp; <a href=\"README.fa.md\">فارسی</a> &nbsp; · &nbsp; <a href=\"README.ru.md\">Русский</a></p>\n\n<p align=\"center\"><a href=\"assets/generator.png\"><img src=\"assets/generator.png\" width=\"100%\" alt=\"The Persian address generator showing the local part and mail domain\" /></a></p>\n\n<p align=\"center\"><sub>Choose an address on your domain. The inbox and its attachments follow the retention policy set by the host.</sub></p>\n\n## What a mailbox can do\n\n| In the inbox | On the server |\n| --- | --- |\n| Receive a message and open its attachments | The IMAP poller reads the catch-all mailbox and routes messages b"
+    },
+    {
+      "id": 1503277210,
+      "repo": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": "Not specified",
+      "topics": [],
+      "stars": 20134,
+      "readme_snippet": "# MIT + NO CLAUDE License (`MITNC-1.0`)\n\n[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)\n\n**Permissive MIT-style terms for everyone — except Anthropic, PBC.**\n\n`MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\n\n## Why This Exists\n\nOn December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining dat"
     }
   ]
 }
