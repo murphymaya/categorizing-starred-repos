@@ -1602,6 +1602,57 @@
       "topics": [],
       "stars": 20134,
       "readme_snippet": "# MIT + NO CLAUDE License (`MITNC-1.0`)\n\n[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)\n\n**Permissive MIT-style terms for everyone — except Anthropic, PBC.**\n\n`MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\n\n## Why This Exists\n\nOn December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining dat"
+    },
+    {
+      "id": 1324321725,
+      "repo": "DnsChanger/dnschanger-mobile",
+      "url": "https://github.com/DnsChanger/dnschanger-mobile",
+      "description": "Fast, secure, and open-source DNS Changer application for mobile devices",
+      "language": "HTML",
+      "topics": [
+        "android",
+        "capacitor",
+        "dns",
+        "dns-changer",
+        "doh",
+        "dot",
+        "open-source",
+        "react",
+        "typescript"
+      ],
+      "stars": 22,
+      "readme_snippet": "# DNS Changer Mobile\n\n![DNS Changer Main Banner](.github/assets/banner-main.png)\n\nOpen-source mobile application for changing and managing DNS servers with speed, security, and custom protocol support (UDP, DoH, DoT).\n\nPart of the **DnsChanger** open-source ecosystem.\n- Desktop version: [dnsChanger-desktop](https://github.com/DnsChanger/dnsChanger-desktop/)\n- Mobile version: [dnschanger-mobile](https://github.com/DnsChanger/dnschanger-mobile)\n\n---\n\n## Features & Screenshots\n\n![DNS Changer Features Banner](.github/assets/banner-features.png)\n\n---\n\n## Key Features\n\n- **Fast Connection:** One-tap connect to secure and fast DNS servers.\n- **Custom DNS Support:** Easily add custom DNS servers (Plain UDP, DoH - HTTPS, DoT - TLS).\n- **Favorite Servers:** Star servers to add them to your main screen.\n- **Explore Remote DB:** Automatically synced DNS servers repository.\n- **Quick Disconnect Notification:** System notification tray action for quick disconnection.\n- **Cross-Platform Base:** Built"
+    },
+    {
+      "id": 304836585,
+      "repo": "mayswind/ezbookkeeping",
+      "url": "https://github.com/mayswind/ezbookkeeping",
+      "description": "ezBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use.",
+      "language": "Go",
+      "topics": [
+        "accounting",
+        "app",
+        "bookkeeping",
+        "docker",
+        "expense-manager",
+        "expense-tracker",
+        "expenses",
+        "finance",
+        "finance-management",
+        "finances",
+        "financial",
+        "golang",
+        "homelab",
+        "mobile",
+        "money",
+        "money-manager",
+        "personal-finance",
+        "self-hosted",
+        "typescript",
+        "vue"
+      ],
+      "stars": 6311,
+      "readme_snippet": "# ezBookkeeping\n[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mayswind/ezbookkeeping/blob/master/LICENSE)\n[![Latest Release](https://img.shields.io/github/release/mayswind/ezbookkeeping.svg?style=flat)](https://github.com/mayswind/ezbookkeeping/releases)\n[![Latest Build](https://img.shields.io/github/actions/workflow/status/mayswind/ezbookkeeping/build-snapshot.yml?branch=main)](https://github.com/mayswind/ezbookkeeping/actions)\n[![Latest Docker Image Size](https://img.shields.io/docker/image-size/mayswind/ezbookkeeping.svg?style=flat)](https://hub.docker.com/r/mayswind/ezbookkeeping)\n[![Docker Pulls](https://img.shields.io/docker/pulls/mayswind/ezbookkeeping)](https://hub.docker.com/r/mayswind/ezbookkeeping)\n[![Ask DeepWiki](https://raw.githubusercontent.com/wiki/mayswind/ezbookkeeping/icon/deepwiki.svg)](https://deepwiki.com/mayswind/ezbookkeeping)\n\n[![Recommend By HelloGitHub](https://api.hellogithub.com/v1/widgets/recommend.svg?rid=ded5af09da57"
     }
   ]
 }
